@@ -22,6 +22,17 @@ from harness.schema import read_jsonl, write_jsonl
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def load_env(path: Path = ROOT / ".env") -> None:
+    """Read KEY=value lines from .env into the environment (keys never leave this machine)."""
+    import os
+    if path.exists():
+        for line in path.read_text().splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                if v.strip():
+                    os.environ.setdefault(k.strip(), v.strip())
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", required=True, help="comma-separated labels from config/models.json")
@@ -31,6 +42,7 @@ def main(argv=None):
     ap.add_argument("--k", type=int, default=5)
     ap.add_argument("--limit", type=int, default=None)
     args = ap.parse_args(argv)
+    load_env()
 
     cfgs = {m["label"]: m for m in json.loads((ROOT / "config/models.json").read_text())["models"]}
     labels = args.models.split(",")
