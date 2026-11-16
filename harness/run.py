@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", required=True, help="comma-separated labels from config/models.json")
-    ap.add_argument("--questions", default=str(ROOT / "data/core_questions.jsonl"))
+    ap.add_argument("--questions", default=str(ROOT / "data/questions.jsonl"))
     ap.add_argument("--retrieval", choices=["on", "off", "both"], default="both")
     ap.add_argument("--snapshots", default=str(ROOT / "sources/snapshots"))
     ap.add_argument("--k", type=int, default=5)

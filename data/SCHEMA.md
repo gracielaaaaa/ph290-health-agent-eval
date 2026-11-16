@@ -2,7 +2,7 @@
 
 All question text is synthetic. No real resident, patient, or student data is used anywhere in this repository.
 
-## `core_questions.jsonl` (what the model sees)
+## `questions.jsonl` (what the model sees; `core_questions.jsonl` is the 50 plain English originals)
 One question per line.
 
 | Field | Type | Notes |
@@ -14,8 +14,9 @@ One question per line.
 | `phrasing` | enum | `plain`, `worried` (an anxious resident), `low_literacy` (short words, possible misspellings) |
 | `text` | string | The question |
 | `synthetic` | bool | Must be `true` |
+| `translation_reviewed` | bool | Spanish only. True after the Spanish rater checks the wording |
 
-Planned size: 50 core questions x 3 English phrasings = 150, plus about 60 Spanish questions (20 core questions x 3 phrasings).
+Size: 50 core questions x 3 English phrasings = 150, plus 60 Spanish questions (20 core questions, 4 per topic, x 3 phrasings) = 210. Variants keep the same facts as the plain question so one key fits all of them.
 
 ## `answer_key.jsonl` (what graders see, never sent to a model)
 One key per core question.

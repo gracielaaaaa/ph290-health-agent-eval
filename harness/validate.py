@@ -14,8 +14,10 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def main() -> int:
-    q, k = ROOT / "data/core_questions.jsonl", ROOT / "data/answer_key.jsonl"
-    errs = validate_files(q, k)
+    q, k = ROOT / "data/questions.jsonl", ROOT / "data/answer_key.jsonl"
+    errs = validate_files(ROOT / "data/core_questions.jsonl", k) + validate_files(q, k)
+    allq = read_jsonl(q)
+    print("full set by language/phrasing:", dict(Counter((x["language"], x["phrasing"]) for x in allq)))
     keys = read_jsonl(k)
     print(f"questions: {len(read_jsonl(q))}, keys: {len(keys)}")
     print("by topic:", dict(Counter(x["topic"] for x in keys)))

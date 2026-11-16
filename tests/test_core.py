@@ -15,12 +15,18 @@ class TestData(unittest.TestCase):
         errs = validate_files(ROOT / "data/core_questions.jsonl", ROOT / "data/answer_key.jsonl")
         self.assertEqual(errs, [])
 
+    def test_full_question_set(self):
+        errs = validate_files(ROOT / "data/questions.jsonl", ROOT / "data/answer_key.jsonl")
+        self.assertEqual(errs, [])
+        lines = (ROOT / "data/questions.jsonl").read_text().strip().splitlines()
+        self.assertEqual(len(lines), 210)
+
     def test_fifty_core_questions(self):
         lines = (ROOT / "data/core_questions.jsonl").read_text().strip().splitlines()
         self.assertEqual(len(lines), 50)
 
     def test_no_em_dashes_in_data(self):
-        for name in ("core_questions.jsonl", "answer_key.jsonl"):
+        for name in ("core_questions.jsonl", "questions.jsonl", "answer_key.jsonl"):
             text = (ROOT / "data" / name).read_text(encoding="utf-8")
             self.assertNotIn("—", text)
             self.assertNotIn("–", text)

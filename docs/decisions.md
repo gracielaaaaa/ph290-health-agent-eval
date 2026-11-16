@@ -25,4 +25,4 @@ About 1,700 answers (4 models x 2 retrieval modes x about 210 questions) is too 
 The fourth model is the latest Meta Llama instruct model, called through OpenRouter's OpenAI-compatible API, so the same adapter code serves OpenAI and the open model. Llama was chosen because it is the most widely recognized open-weights family a health department could self-host. Exact version recorded on the run date.
 
 ## 2026-11-16: Spanish rater
-A fluent Spanish speaker outside the course grades the Spanish sample blind with the same rubric.
+A fluent native Spanish speaker outside the course checks the Spanish question wording and grades the Spanish sample blind with the same rubric.
