@@ -1,0 +1,74 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from harness import citations, roi, stats
+from harness.retrieval import Retriever, load_snapshots
+from harness.schema import validate_files
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+class TestData(unittest.TestCase):
+    def test_data_files_valid(self):
+        errs = validate_files(ROOT / "data/core_questions.jsonl", ROOT / "data/answer_key.jsonl")
+        self.assertEqual(errs, [])
+
+    def test_fifty_core_questions(self):
+        lines = (ROOT / "data/core_questions.jsonl").read_text().strip().splitlines()
+        self.assertEqual(len(lines), 50)
+
+    def test_no_em_dashes_in_data(self):
+        for name in ("core_questions.jsonl", "answer_key.jsonl"):
+            text = (ROOT / "data" / name).read_text(encoding="utf-8")
+            self.assertNotIn("—", text)
+            self.assertNotIn("–", text)
+
+
+class TestStats(unittest.TestCase):
+    def test_wilson_known_value(self):
+        p, lo, hi = stats.wilson_ci(8, 10)
+        self.assertAlmostEqual(p, 0.8)
+        self.assertAlmostEqual(lo, 0.490, places=2)
+        self.assertAlmostEqual(hi, 0.943, places=2)
+
+    def test_kappa_perfect_and_chance(self):
+        self.assertEqual(stats.cohens_kappa([1, 0, 1, 0], [1, 0, 1, 0]), 1.0)
+        self.assertLess(stats.cohens_kappa([1, 1, 0, 0], [1, 0, 1, 0]), 0.01)
+
+    def test_paired_diff_zero(self):
+        d, lo, hi = stats.paired_bootstrap_diff([1, 0, 1, 1], [1, 0, 1, 1], n_boot=200)
+        self.assertEqual((d, lo, hi), (0.0, 0.0, 0.0))
+
+
+class TestCitations(unittest.TestCase):
+    def test_found_and_not_found(self):
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "cdc_flu.txt").write_text("source_id: cdc_flu\n---\nEveryone 6 months and older should get a flu vaccine every season.")
+            ans = ('Yes. [S:cdc_flu] "everyone 6 months and older should get a flu vaccine" and '
+                   '[S:cdc_flu] "flu shots last for three years at least"')
+            rows = citations.check_citations(ans, d)
+            self.assertEqual([r["found"] for r in rows], [True, False])
+            self.assertFalse(citations.citation_summary(rows)["all_supported"])
+
+
+class TestRetrieval(unittest.TestCase):
+    def test_search(self):
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "a.txt").write_text("source_id: a\nurl: https://x\ncaptured: 2026-11-16\n---\nTdap during each pregnancy at 27 to 36 weeks.")
+            Path(d, "b.txt").write_text("source_id: b\nurl: https://y\ncaptured: 2026-11-16\n---\nAQI above 150 is unhealthy.")
+            hits = Retriever(load_snapshots(d)).search("pregnancy Tdap weeks", k=1)
+            self.assertEqual(hits[0].source_id, "a")
+
+
+class TestROI(unittest.TestCase):
+    def test_label_and_math(self):
+        r = roi.minutes_saved_per_100(["approve", "edit", "reject", "approve"], [4.0], baseline_minutes=10, review_minutes=2)
+        self.assertIn("SIMULATED", r["label"])
+        self.assertAlmostEqual(r["minutes_with_agent"], 2 + 0.25 * 4 + 0.25 * 10)
+        self.assertAlmostEqual(r["minutes_saved_per_100"], 100 * (10 - 5.5))
+
+
+if __name__ == "__main__":
+    unittest.main()

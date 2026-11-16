@@ -1,0 +1,10 @@
+{
+  "_note": "Fill exact model IDs on the run date and do not change them mid-run. The run log records provider-reported versions.",
+  "models": [
+    {"label": "anthropic", "provider": "anthropic", "model_id": "TBD_on_run_date", "temperature": 0.0, "max_tokens": 800},
+    {"label": "openai", "provider": "openai", "model_id": "TBD_on_run_date", "temperature": 0.0, "max_tokens": 800},
+    {"label": "google", "provider": "google", "model_id": "TBD_on_run_date", "temperature": 0.0, "max_tokens": 800},
+    {"label": "open_weights", "provider": "open_weights", "model_id": "TBD_on_run_date", "base_url": "TBD", "api_key_env": "OPEN_MODEL_API_KEY", "temperature": 0.0, "max_tokens": 800},
+    {"label": "dry_run", "provider": "echo", "model_id": "echo-0"}
+  ]
+}

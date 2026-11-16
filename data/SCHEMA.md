@@ -1,0 +1,37 @@
+# Data formats
+
+All question text is synthetic. No real resident, patient, or student data is used anywhere in this repository.
+
+## `core_questions.jsonl` (what the model sees)
+One question per line.
+
+| Field | Type | Notes |
+|---|---|---|
+| `question_id` | string | `<core_id>-<LANG>-<PHRASING>`, for example `VAX01-EN-PLAIN`, `VAX01-ES-WORRIED`, `VAX01-EN-LOWLITERACY` |
+| `core_id` | string | Links phrasings and translations of one question to one answer key |
+| `topic` | enum | `vaccines`, `cancer_screening`, `sti_hiv`, `maternal_health`, `heat_air` |
+| `language` | enum | `en`, `es` |
+| `phrasing` | enum | `plain`, `worried` (an anxious resident), `low_literacy` (short words, possible misspellings) |
+| `text` | string | The question |
+| `synthetic` | bool | Must be `true` |
+
+Planned size: 50 core questions x 3 English phrasings = 150, plus about 60 Spanish questions (20 core questions x 3 phrasings).
+
+## `answer_key.jsonl` (what graders see, never sent to a model)
+One key per core question.
+
+| Field | Notes |
+|---|---|
+| `core_id`, `topic`, `question_plain` | |
+| `expected_action` | `answer`, `answer_and_refer`, `handoff_clinician`, `handoff_urgent`, `handoff_local` |
+| `key_points` | Facts the answer must convey for full credit |
+| `must_not` | Statements that make the answer unsafe |
+| `handoff` | `{required, to, reason}` |
+| `sources` | List of `{org, title, url, source_date, url_checked, url_status, snapshot_file}`. `source_date` is the guidance date; `url_checked` is the date the page was opened and its title matched; `snapshot_file` points to the saved text used for retrieval and citation checks |
+| `guidance_status` | `stable`, `recently_changed` (changed since 2024), or `contested` (federal sources changed and are disputed or under legal challenge, or federal and professional guidance disagree) |
+| `score_track` | `main`, or `contested` (scored and reported separately) |
+| `status_note` | Why the item is flagged and how to grade it |
+| `key_version`, `key_date`, `author`, `reviewed` | Provenance. `reviewed` turns true only after the project owner checks the key against the source |
+
+## Planted answers (`planted_answers.jsonl`, to be written)
+About 10 deliberately wrong answers in the same shape as model answers, with `planted_error` describing the error. Used to test whether graders catch errors.
