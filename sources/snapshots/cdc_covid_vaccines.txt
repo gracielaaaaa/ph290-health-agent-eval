@@ -1,0 +1,69 @@
+source_id: cdc_covid_vaccines
+url: https://www.cdc.gov/covid/vaccines/index.html
+captured: 2026-11-16
+---
+COVID-19 Vaccines | COVID-19 | CDC
+Skip directly to site content
+Skip directly to search
+An official website of the United States government
+Here's how you know
+Official websites use .gov
+A .gov website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+COVID-19 Vaccines
+July 30, 2025
+Español
+Purpose
+Learn about COVID-19 vaccine recommendations, what to expect when getting a vaccine, and vaccine effectiveness.
+Resources
+Staying Up to Date with COVID-19 Vaccines
+People who are up to date with their COVID-19 vaccine have lower risk of severe illness.
+Getting Your COVID-19 Vaccine
+Learn how to schedule and know what to expect at your COVID-19 appointment.
+COVID-19 Vaccine Basics
+Learn how COVID-19 vaccines help our bodies develop immunity to the virus that causes COVID-19.
+Benefits of Getting Vaccinated
+Find out why you should get the COVID-19 vaccine and how it protects you from getting sick.
+Vaccines for Moderately to Severely Immunocompromised People
+COVID-19 vaccine information for people who are moderately or severely immunocompromised.
+COVID-19 Vaccination for People Who Would Like to Have a Baby
+Information on COVID-19 vaccines for people who would like to have a baby.
+COVID-19 Vaccination for Women Who Are Pregnant or Breastfeeding
+What you need to know about COVID-19 vaccines if you are pregnant or breastfeeding.
+COVID-19 Vaccination for Long-term Care Residents
+Information about COVID-19 vaccines for long-term care residents.
+Vaccine Effectiveness
+Information for public health professionals and researchers on COVID-19 vaccine effectiveness.
+July 30, 2025
+Sources
+Print
+Share
+Facebook
+LinkedIn
+Twitter
+Syndicate
+Content Source:
+National Center for Immunization and Respiratory Diseases; Coronavirus and Other Respiratory Viruses Division
+Covid
+COVID-19 (coronavirus disease 2019) is a disease caused by a virus named SARS-CoV-2. It can be very contagious and spreads quickly.
+View All
+For Everyone
+About COVID-19
+Symptoms
+People with Certain Medical Conditions and COVID-19
+COVID-19 Vaccines
+Testing
+Treatment
+How to Protect Yourself and Others
+Tools and Resources
+Health Care Providers
+Interim Clinical Considerations
+Clinical Care Quick Reference
+Containing COVID-19 in Non-U.S. Healthcare Settings
+Public Health
+Surveillance and Data Analytics
+SARS-CoV-2 Laboratory Biosafety Guidelines
+Antibody Seroprevalence
+View All
+Sign up for Email Updates

@@ -1,0 +1,37 @@
+source_id: immunize_ask_experts_how_do_acogs_2026_27_covid_19_vaccinati
+url: https://www.immunize.org/ask-experts/how-do-acogs-2026-27-covid-19-vaccination-recommendations-differ-from-cdcs-clinical-considerations/
+captured: 2026-11-16
+---
+Ask the Experts
+Skip to content
+Immunize.org supports evidence-based vaccination recommendations and schedules. Read more at About Us.
+Welcome to the new Immunize.org!
+Our website may look a lot different, but the trusted, up-to-date information you rely on is still here.
+Let’s take a quick tour!
+Navigation
+We’ve updated the menus so you can find whatever you’re looking for, be it VISs, patient handouts, Ask the Experts, or updates and guidance from official sources.
+Filters and Improved Search
+Many pages now include robust filter options, keyword search, and list sorting to help find the exact answer or resource you need within our large repository of information.
+Mobile-Friendly
+Our new website is easy to use on mobile devices and tablets, so immunization information is ready for you no matter where you are.
+Don't show again
+Home / Ask The Experts / How do ACOG’s 2026–27 COVID-19 vaccination recommendations differ from CDC’s clinical considerations?
+ACOG recommends COVID-19 vaccination during pregnancy and permits vaccination in any trimester, emphasizing receipt as soon as a dose is due to protect maternal and infant health. ACOG also recommends vaccination for eligible postpartum and lactating patients.
+CDC’s September 2026 clinical considerations recommend vaccination for all adults, but its pregnancy and breastfeeding section emphasizes product-specific data in FDA package inserts. Previous versions of CDC recommendations have emphasized the evidence for the safety and benefits of COVID-19 vaccination during pregnancy; however, changes made to the website since 2025 have resulted in this information being removed from CDC’s website. As a result, CDC’s guidance no longer echoes ACOG’s strong pregnancy-specific recommendation, although no evidence supports a change in previous conclusions on the safety and effectiveness of the vaccine during pregnancy. See www.acog.org/clinical-information/maternal-immunization-schedule and www.cdc.gov/covid/hcp/vaccine-considerations/special-situations-and-populations.html.
+Last reviewed:
+October 18, 2026
+All Ask the Experts Questions
+This page was updated on October 18, 2026.
+Our Affiliated Sites
+For the Public:
+VaccineInformation.org
+For Coalitions:
+ImmunizationCoalitions.org
+Let's Get Real
+Information about pediatric vaccines for parents and providers.
+65+ Flu Defense
+Protect vulnerable, older adult patients from influenza.
+Give2MenACWY.org
+Improve protection from meningococcal serogroups ACWY.
+NAIIS
+Home of the National Adult and Influenza Immunization Summit.

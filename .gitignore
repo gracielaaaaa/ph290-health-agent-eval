@@ -6,3 +6,4 @@ results/runs/*/
 !results/runs/.gitkeep
 # blind-grading key maps stay local until grading is finished
 results/blind_keys/
+sources/raw/

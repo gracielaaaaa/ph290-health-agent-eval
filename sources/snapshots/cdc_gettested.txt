@@ -1,0 +1,9 @@
+source_id: cdc_gettested
+url: https://gettested.cdc.gov/
+captured: 2026-11-16
+---
+Get Tested | CDC NPINSkip to main content
+GetTested - National HIV, STD, and Hepatitis Testing
+HIV, STI, and Viral Hepatitis Testing and Vaccines Near You
+If you are sexually active, getting tested for STIs is one of the most important things you can do to protect your health. Make sure you have an open and honest conversation about your sexual history and STI testing with your doctor and ask whether you should be tested for STIs. If you are not comfortable talking with your regular health care provider about STIs, there are many clinics that provide confidential and free or low-cost testing.
+Learn more about STI Testing Recommendations
