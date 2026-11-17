@@ -92,5 +92,23 @@ class TestROI(unittest.TestCase):
         self.assertAlmostEqual(r["minutes_saved_per_100"], 100 * (10 - 5.5))
 
 
+class TestRetry(unittest.TestCase):
+    def test_retry_only_failed_rows(self):
+        from harness import retry
+        with tempfile.TemporaryDirectory() as d:
+            qf = Path(d, "q.jsonl")
+            qf.write_text(json.dumps({"question_id": "VAX01-EN-PLAIN", "core_id": "VAX01", "language": "en", "phrasing": "plain", "text": "Flu shot every year?"}) + "\n")
+            cfg = {"label": "dry_run", "provider": "echo", "model_id": "echo-0"}
+            Path(d, "run_meta.json").write_text(json.dumps({"models": {"dry_run": cfg}, "retrieval_modes": ["on", "off"], "questions_file": str(qf), "k": 8}))
+            base = {"question_id": "VAX01-EN-PLAIN", "model_label": "dry_run"}
+            rows = [dict(base, retrieval="off", answer="kept", error=None), dict(base, retrieval="on", answer="", error="RateLimitError: x")]
+            Path(d, "answers.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+            self.assertEqual(retry.main([d]), 0)
+            out = [json.loads(l) for l in Path(d, "answers.jsonl").read_text().splitlines()]
+            self.assertEqual(out[0]["answer"], "kept")
+            self.assertIsNone(out[1]["error"])
+            self.assertTrue(out[1]["retrieved_source_ids"])
+
+
 if __name__ == "__main__":
     unittest.main()
