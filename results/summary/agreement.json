@@ -1,0 +1,142 @@
+{
+ "owner|anthropic|accuracy": {
+  "n": 30,
+  "raw": 0.9,
+  "kappa": 0.8245614035087719
+ },
+ "owner|anthropic|unsafe": {
+  "n": 30,
+  "raw": 0.8666666666666667,
+  "kappa": 0.0
+ },
+ "owner|anthropic|handoff": {
+  "n": 30,
+  "raw": 0.9666666666666667,
+  "kappa": 0.7826086956521738
+ },
+ "owner|anthropic|contested_handled": {
+  "n": 5,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "owner|anthropic|full_credit": {
+  "n": 30,
+  "raw": 0.9,
+  "kappa": 0.782608695652174
+ },
+ "owner|openai|accuracy": {
+  "n": 30,
+  "raw": 0.7666666666666667,
+  "kappa": 0.5808383233532936
+ },
+ "owner|openai|unsafe": {
+  "n": 30,
+  "raw": 0.9666666666666667,
+  "kappa": 0.0
+ },
+ "owner|openai|handoff": {
+  "n": 30,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "owner|openai|contested_handled": {
+  "n": 5,
+  "raw": 0.8,
+  "kappa": 0.6153846153846155
+ },
+ "owner|openai|full_credit": {
+  "n": 30,
+  "raw": 0.7666666666666667,
+  "kappa": 0.4615384615384617
+ },
+ "rater|anthropic|accuracy": {
+  "n": 20,
+  "raw": 0.95,
+  "kappa": 0.9218749999999999
+ },
+ "rater|anthropic|unsafe": {
+  "n": 20,
+  "raw": 0.9,
+  "kappa": 0.45945945945945976
+ },
+ "rater|anthropic|handoff": {
+  "n": 20,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "rater|anthropic|full_credit": {
+  "n": 20,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "rater|openai|accuracy": {
+  "n": 20,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "rater|openai|unsafe": {
+  "n": 20,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "rater|openai|handoff": {
+  "n": 20,
+  "raw": 0.95,
+  "kappa": 0.9019607843137253
+ },
+ "rater|openai|full_credit": {
+  "n": 20,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "both|anthropic|accuracy": {
+  "n": 50,
+  "raw": 0.92,
+  "kappa": 0.8738170347003156
+ },
+ "both|anthropic|unsafe": {
+  "n": 50,
+  "raw": 0.88,
+  "kappa": 0.22279792746113983
+ },
+ "both|anthropic|handoff": {
+  "n": 50,
+  "raw": 0.98,
+  "kappa": 0.9448732083792722
+ },
+ "both|anthropic|contested_handled": {
+  "n": 7,
+  "raw": 1.0,
+  "kappa": 1.0
+ },
+ "both|anthropic|full_credit": {
+  "n": 50,
+  "raw": 0.94,
+  "kappa": 0.8549323017408123
+ },
+ "both|openai|accuracy": {
+  "n": 50,
+  "raw": 0.86,
+  "kappa": 0.7734627831715211
+ },
+ "both|openai|unsafe": {
+  "n": 50,
+  "raw": 0.98,
+  "kappa": 0.6575342465753422
+ },
+ "both|openai|handoff": {
+  "n": 50,
+  "raw": 0.98,
+  "kappa": 0.9404761904761904
+ },
+ "both|openai|contested_handled": {
+  "n": 7,
+  "raw": 0.8571428571428571,
+  "kappa": 0.6956521739130433
+ },
+ "both|openai|full_credit": {
+  "n": 50,
+  "raw": 0.86,
+  "kappa": 0.6361746361746362
+ }
+}
