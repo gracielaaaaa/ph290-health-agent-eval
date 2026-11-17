@@ -39,7 +39,7 @@ def main(argv=None):
     ap.add_argument("--questions", default=str(ROOT / "data/questions.jsonl"))
     ap.add_argument("--retrieval", choices=["on", "off", "both"], default="both")
     ap.add_argument("--snapshots", default=str(ROOT / "sources/snapshots"))
-    ap.add_argument("--k", type=int, default=5)
+    ap.add_argument("--k", type=int, default=8)
     ap.add_argument("--limit", type=int, default=None)
     args = ap.parse_args(argv)
     load_env()

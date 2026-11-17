@@ -38,13 +38,25 @@ def load_snapshots(snapshot_dir: str | Path, chunk_chars: int = 900) -> list[Chu
         raw = path.read_text(encoding="utf-8")
         header, _, body = raw.partition("\n---\n")
         meta = dict(line.split(": ", 1) for line in header.splitlines() if ": " in line)
-        paras = [p.strip() for p in body.split("\n\n") if p.strip()]
+        # Snapshots break lines with single newlines; pack lines into ~chunk_chars passages and split
+        # any single line longer than that at sentence ends, so one chunk is never a whole page.
+        paras = []
+        for line in (ln.strip() for ln in body.splitlines()):
+            if not line:
+                continue
+            while len(line) > chunk_chars:
+                cut = line.rfind(". ", 0, chunk_chars)
+                cut = cut + 1 if cut > chunk_chars // 3 else chunk_chars
+                paras.append(line[:cut].strip())
+                line = line[cut:].strip()
+            if line:
+                paras.append(line)
         buf = ""
         for p in paras:
             if len(buf) + len(p) > chunk_chars and buf:
                 chunks.append(Chunk(meta.get("source_id", path.stem), meta.get("url", ""), meta.get("captured", ""), buf))
                 buf = ""
-            buf = (buf + "\n\n" + p).strip()
+            buf = (buf + "\n" + p).strip()
         if buf:
             chunks.append(Chunk(meta.get("source_id", path.stem), meta.get("url", ""), meta.get("captured", ""), buf))
     return chunks

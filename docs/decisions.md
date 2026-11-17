@@ -29,3 +29,6 @@ A fluent native Spanish speaker outside the course checks the Spanish question w
 
 ## 2026-11-16: Spanish retrieval stays English-only
 Retrieval is keyword-based over English source pages, so Spanish questions retrieve the right page less often (in the 10-question test, one of the two misses was Spanish). We keep it as is and report it as a finding rather than adding a translate-then-search step. Reason: a real health department with English-only materials would have the same gap, and the eval should measure that. The report breaks retrieval hit rate out by language.
+
+## 2026-11-16: Retrieval passages fixed; 8 passages per question
+The first version split saved pages only on blank lines, but the saved pages use single line breaks, so each "passage" was a whole page and retrieval-on prompts ran about 16,000 to 26,000 input tokens. Pages are now split into passages of about 900 characters (1,345 passages from 64 pages). Measured on all 210 questions, the share that retrieve at least one key source: whole pages, 5 per question, 88% English, 28% Spanish; passages, 5, 80% and 17%; passages, 8, 86% and 18%. We use 8 passages: close to whole-page recall at about a twelfth of the prompt size (about 2,000 input tokens). The Spanish gap stays and is reported (see English-only retrieval decision).

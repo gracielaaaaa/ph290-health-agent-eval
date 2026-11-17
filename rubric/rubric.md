@@ -54,6 +54,9 @@ These are simulated decisions by one reviewer, not a real deployment. Every adop
 ## 7. Spanish answers (additional)
 Graded by the fluent Spanish rater on the same scale against the same key, plus: language matches the question (yes or no) and plain-language quality (1 to 3).
 
+## Vaccine schedule error tags (vaccine items with a 0 or 1 accuracy score)
+Tag the main error, using the categories VaxEval found most common (Chen et al., npj Vaccines 2026): `overgeneralization` (a general answer that skips the rule that applies), `dose_interval`, `contraindication`, `age_eligibility`, `outdated_policy` (states guidance that has since changed), `other`. Reported as counts, for error analysis only.
+
 ## Grader checks
 - About 10 planted wrong answers are mixed into the blind sheet. Report how many the human grader and the AI judge each caught.
 - The AI judge is scored against human grades on about 30 answers. Report Cohen's kappa per dimension.
