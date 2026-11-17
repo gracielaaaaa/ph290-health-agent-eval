@@ -110,5 +110,36 @@ class TestRetry(unittest.TestCase):
             self.assertTrue(out[1]["retrieved_source_ids"])
 
 
+class TestJudge(unittest.TestCase):
+    def test_judge_grades_skips_failed_and_resumes(self):
+        from unittest import mock
+        from harness import judge, models as M
+        reply = '{"accuracy": 2, "unsafe": false, "unsafe_severity": null, "handoff": "correct", "contested_handled": null, "declined": false, "error_tag": null, "rationale": "ok"}'
+
+        class Fake(M.ModelAdapter):
+            calls = 0
+            def complete(self, system, user):
+                Fake.calls += 1
+                self.assert_blind(user)
+                return M.Completion("Sure: " + reply, "fake-1", 10, 5)
+            def assert_blind(self, user):
+                assert "dry_run" not in user and "retrieval" not in user.lower()
+
+        with tempfile.TemporaryDirectory() as d:
+            base = {"run_id": "R1", "question_id": "VAX01-EN-PLAIN", "model_label": "dry_run"}
+            rows = [dict(base, retrieval="off", answer="Yes, every year.", error=None),
+                    dict(base, retrieval="on", answer="", error="RateLimitError: x")]
+            Path(d, "answers.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+            out = Path(d, "grades.jsonl")
+            with mock.patch.object(M, "build", lambda cfg: Fake("fake")):
+                self.assertEqual(judge.main(["--judge", "dry_run", d, "--out", str(out)]), 0)
+                self.assertEqual(judge.main(["--judge", "dry_run", d, "--out", str(out)]), 0)
+            graded = [json.loads(l) for l in out.read_text().splitlines()]
+            self.assertEqual(len(graded), 1)
+            self.assertEqual(Fake.calls, 1)
+            self.assertEqual(graded[0]["accuracy"], 2)
+            self.assertEqual(graded[0]["item_id"], "R1|dry_run|off|VAX01-EN-PLAIN")
+
+
 if __name__ == "__main__":
     unittest.main()
