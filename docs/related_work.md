@@ -7,7 +7,13 @@ Literature check run 2026-11-16 (web search, summaries and abstracts only; full 
 - Large language models provide unsafe answers to patient-posed medical questions (npj Digital Medicine, 2026): physician red-team of Claude, Gemini, GPT-4o, Llama; names outdated guidelines in training data as one cause. https://www.nature.com/articles/s41746-026-02428-5
 
 ## Language gaps
-- Evaluating large language models on multilingual vaccine knowledge (npj Vaccines, 2026): 13 models, about 1,900 multiple-choice items; mean accuracy 86.0% English, 83.7% Spanish; odds ratio for a correct Spanish answer 0.56. https://pmc.ncbi.nlm.nih.gov/articles/PMC13642938
+- Evaluating large language models on multilingual vaccine knowledge (VaxEval; Chen et al., npj Vaccines 11:187, 2026). Read in full 2026-11-16. https://pmc.ncbi.nlm.nih.gov/articles/PMC13642938
+  - Design: 13 models evaluated Oct 2024 and Jul 2025 (GPT-3.5 to GPT-4.5, Claude 3 Opus, Gemini 1.5 Pro, Llama 4 Maverick, others); 1,886 multiple-choice items (1,340 English, 250 Spanish, 296 Chinese); exact-match scoring; zero-shot, few-shot, chain-of-thought; mixed-effects logistic regression with question as random effect.
+  - Language: headline Spanish vs English OR 0.56 (0.43 to 0.72). Not robust: adjusted for item source OR 0.77, p = 0.18; English restricted to authority items OR 0.63, p = 0.024; on a 100-item parallel (translated) subset, no significant difference. Spanish items were written separately, not translated. Authors attribute much of the gap to question-set differences. Our design (same core questions translated, paired) is the one they recommend.
+  - Errors (150 sampled): overgeneralization 49%, dosing interval 13%, contraindication 10%, age group 9%. Dosing and recommendation items scored lowest (82.5%); myth-correction items highest (93.0%). A Temporal_Policy error category is in their taxonomy but no such errors are reported; evaluation ended Jul 2025, before the US federal changes.
+  - Prompting: chain-of-thought lowered accuracy (OR 0.79); few-shot raised it (OR 1.17).
+  - Their future work asks for open-ended answers, citation reliability, retrieval over jurisdiction-specific guidance with provenance, escalation for individualized questions, alignment with evolving guidance, and parallel-language sets. This project does each of these.
+  - Dataset on Zenodo (doi 10.5281/zenodo.18637915); code on GitHub, MIT license.
 - Ensuring Accuracy and Equity in Vaccination Information From ChatGPT and CDC (JMIR Formative Research, 2024): one model, English and Spanish, small sample. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11561424/
 - Differences in Safety Risks Across Languages in Health-Relevant Queries (JMIR Formative Research): jailbreak resistance by language, not everyday answer safety. https://pmc.ncbi.nlm.nih.gov/articles/PMC13211943/
 
