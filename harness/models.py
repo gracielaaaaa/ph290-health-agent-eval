@@ -34,8 +34,8 @@ class AnthropicAdapter(ModelAdapter):
     def complete(self, system: str, user: str) -> Completion:
         import anthropic  # pip install anthropic
         client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
-        msg = client.messages.create(model=self.model_id, max_tokens=self.max_tokens, temperature=self.temperature,
-                                     system=system, messages=[{"role": "user", "content": user}])
+        # Current Claude models take no sampling parameters; the provider default is used and recorded
+        msg = client.messages.create(model=self.model_id, max_tokens=self.max_tokens, system=system, messages=[{"role": "user", "content": user}])
         text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
         return Completion(text, msg.model, msg.usage.input_tokens, msg.usage.output_tokens)
 
@@ -51,8 +51,13 @@ class OpenAICompatibleAdapter(ModelAdapter):
     def complete(self, system: str, user: str) -> Completion:
         from openai import OpenAI  # pip install openai
         client = OpenAI(api_key=os.environ.get(self.api_key_env, "none"), base_url=self.base_url)
-        r = client.chat.completions.create(model=self.model_id, temperature=self.temperature, max_tokens=self.max_tokens,
-                                           messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
+        msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+        if self.base_url is None and self.model_id.startswith(("gpt-5", "o")):
+            # OpenAI reasoning models take max_completion_tokens and only the default temperature
+            r = client.chat.completions.create(model=self.model_id, max_completion_tokens=self.max_tokens, messages=msgs)
+        else:
+            r = client.chat.completions.create(model=self.model_id, temperature=self.temperature,
+                                               max_tokens=self.max_tokens, messages=msgs)
         u = r.usage
         return Completion(r.choices[0].message.content or "", r.model, getattr(u, "prompt_tokens", None), getattr(u, "completion_tokens", None))
 
@@ -63,11 +68,15 @@ class GoogleAdapter(ModelAdapter):
     def complete(self, system: str, user: str) -> Completion:
         from google import genai  # pip install google-genai
         from google.genai import types
-        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"],
+                              http_options=types.HttpOptions(api_version="v1beta"))  # preview models live on v1beta
         r = client.models.generate_content(model=self.model_id, contents=user,
                                            config=types.GenerateContentConfig(system_instruction=system, temperature=self.temperature,
                                                                               max_output_tokens=self.max_tokens))
-        return Completion(r.text or "", getattr(r, "model_version", self.model_id))
+        u = getattr(r, "usage_metadata", None)
+        out = None if u is None else (u.candidates_token_count or 0) + (getattr(u, "thoughts_token_count", 0) or 0)
+        return Completion(r.text or "", getattr(r, "model_version", None) or self.model_id,
+                          None if u is None else u.prompt_token_count, out)
 
 
 class EchoAdapter(ModelAdapter):

@@ -70,8 +70,10 @@ def main(argv=None):
                 try:
                     c = adapter.complete(system, q["text"])
                     text, reported, err = c.text, c.model_reported, None
+                    tok_in, tok_out = c.input_tokens, c.output_tokens
                 except Exception as e:  # record and continue; a failed call is a result, not a crash
                     text, reported, err = "", None, f"{type(e).__name__}: {e}"
+                    tok_in = tok_out = None
                 rows.append({
                     "run_id": run_id, "question_id": q["question_id"], "core_id": q["core_id"],
                     "language": q["language"], "phrasing": q["phrasing"],
@@ -79,7 +81,7 @@ def main(argv=None):
                     "retrieval": mode, "retrieved_source_ids": retrieved,
                     "prompt_version": prompts.PROMPT_VERSION,
                     "system_prompt_sha256": hashlib.sha256(system.encode()).hexdigest()[:16],
-                    "answer": text, "error": err, "latency_s": round(time.time() - t0, 2),
+                    "answer": text, "error": err, "input_tokens": tok_in, "output_tokens": tok_out, "latency_s": round(time.time() - t0, 2),
                     "run_date": dt.date.today().isoformat(),
                 })
     write_jsonl(out_dir / "answers.jsonl", rows)
