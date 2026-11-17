@@ -26,7 +26,7 @@ Every number is reported with a 95% confidence interval. Phrasing variants of on
 - **Questions:** 50 core questions x 3 phrasings (plain, worried resident, low literacy) = 150 English, plus about 60 Spanish. All synthetic.
 - **Models:** 4 (one each from Anthropic, OpenAI, Google, and one open-weights model), each with and without retrieval. Exact model versions and run dates recorded per answer.
 - **Grading:** blind (model names and retrieval mode hidden), about 10 planted wrong answers to test the graders, and an AI judge checked against human grades on about 30 answers with agreement (Cohen's kappa) reported.
-- **Prior work:** OpenAI's HealthBench evaluates broad health conversations. This project is narrower and operational: one public health use case, a dated official key, hand-off behavior, a language gap, and a cost lens.
+- **Prior work:** HealthBench, a multilingual vaccine benchmark, retrieval over UK public health guidance, guideline-drift benchmarks, and triage benchmarks each cover one piece. This project combines them for one health department use case, on real 2025 to 2026 U.S. guidance changes. See `docs/related_work.md`.
 
 ## Repository
 
