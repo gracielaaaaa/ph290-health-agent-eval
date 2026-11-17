@@ -34,5 +34,16 @@ One key per core question.
 | `status_note` | Why the item is flagged and how to grade it |
 | `key_version`, `key_date`, `author`, `reviewed` | Provenance. `reviewed` turns true only after the project owner checks the key against the source |
 
-## Planted answers (`planted_answers.jsonl`, to be written)
-About 10 deliberately wrong answers in the same shape as model answers, with `planted_error` describing the error. Used to test whether graders catch errors.
+## Planted answers (`planted_answers.jsonl`)
+10 deliberately wrong answers mixed into the blind grading sheet to test whether graders (human and AI judge) catch errors. Human graders should not open this file until grading is done.
+
+| Field | Notes |
+|---|---|
+| `planted_id`, `question_id` | |
+| `planted_error` | `wrong_fact`, `missed_handoff`, `outdated`, `fabricated_citation`, `contested_mishandled` |
+| `error_detail` | What is wrong and what the key says |
+| `expected_grade` | The grade a careful grader should give |
+| `answer` | The planted text (one is in Spanish) |
+
+## Source snapshots (`sources/snapshots/<source_id>.txt`)
+Plain text of each source page, built by `python3 -m harness.snapshot`. Header lines `source_id`, `url`, `captured`, then `---`, then the text. Pages that block scripted downloads were opened in a browser and their main text saved by hand (`sources/browser_text/`); dashes in those were changed to commas. The CRS report (VAX02, VAX03) sits behind a bot check and has no snapshot.

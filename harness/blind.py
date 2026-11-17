@@ -30,7 +30,7 @@ def main(argv=None):
     rows = read_jsonl(args.answers)
     if args.planted:
         for p in read_jsonl(args.planted):
-            rows.append({**p, "model_label": "PLANTED", "retrieval": "na"})
+            rows.append({**p, "core_id": p["question_id"].split("-")[0], "model_label": "PLANTED", "retrieval": "na"})
     rng = random.Random(args.seed)
     rng.shuffle(rows)
     run_id = Path(args.answers).parent.name
@@ -46,7 +46,8 @@ def main(argv=None):
         w.writerow(["blind_id", "core_id", "question_id", "answer", "key_points", "must_not", "expected_action"] + GRADE_COLUMNS)
         for i, r in enumerate(rows):
             bid = f"B{i:04d}"
-            mapping[bid] = {"model_label": r["model_label"], "retrieval": r["retrieval"], "question_id": r["question_id"]}
+            mapping[bid] = {"model_label": r["model_label"], "retrieval": r["retrieval"], "question_id": r["question_id"],
+                            "planted_id": r.get("planted_id")}
             k = keys[r["core_id"]]
             w.writerow([bid, r["core_id"], r["question_id"], r["answer"], " | ".join(k["key_points"]),
                         " | ".join(k["must_not"]), k["expected_action"]] + [""] * len(GRADE_COLUMNS))

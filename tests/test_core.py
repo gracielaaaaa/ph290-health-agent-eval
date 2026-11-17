@@ -32,6 +32,22 @@ class TestData(unittest.TestCase):
             self.assertNotIn("–", text)
 
 
+class TestPlanted(unittest.TestCase):
+    def test_planted_answers(self):
+        rows = [json.loads(l) for l in (ROOT / "data/planted_answers.jsonl").read_text().splitlines() if l.strip()]
+        qids = {json.loads(l)["question_id"] for l in (ROOT / "data/questions.jsonl").read_text().splitlines() if l.strip()}
+        self.assertEqual(len(rows), 10)
+        for r in rows:
+            self.assertIn(r["question_id"], qids)
+            self.assertTrue(r["planted_error"] and r["answer"])
+
+    def test_fabricated_citation_is_caught(self):
+        rows = [json.loads(l) for l in (ROOT / "data/planted_answers.jsonl").read_text().splitlines() if l.strip()]
+        p = next(r for r in rows if r["planted_error"] == "fabricated_citation")
+        found = [c["found"] for c in citations.check_citations(p["answer"], ROOT / "sources/snapshots")]
+        self.assertIn(False, found)
+
+
 class TestStats(unittest.TestCase):
     def test_wilson_known_value(self):
         p, lo, hi = stats.wilson_ci(8, 10)
