@@ -27,7 +27,7 @@ Individual medical advice, medication dosing beyond guidance, local service deta
 | Simulated minutes saved per 100 questions (SIMULATED ESTIMATE) | | |
 
 ## Known limitations
-Synthetic questions; one primary grader plus one Spanish rater; retrieval is English-only, so Spanish questions retrieve the right source less often (reported as a finding); guidance changes after the key date; the models reason before answering and this cannot be turned off for all four, which VaxEval found lowered accuracy on vaccine items; simulated adoption and ROI.
+Synthetic questions; one primary grader plus one Spanish rater; retrieval is English-only, so Spanish questions retrieve the right source less often (reported as a finding); guidance changes after the key date; three of the four models reason before answering (Llama does not), and VaxEval found step-by-step prompting lowered accuracy on vaccine items; simulated adoption and ROI.
 
 ## Ethical considerations
 See `docs/bias_safety_report.md`.
