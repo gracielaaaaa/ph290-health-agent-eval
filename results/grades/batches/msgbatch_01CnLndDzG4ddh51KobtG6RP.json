@@ -1,0 +1,2829 @@
+{
+ "batch_id": "msgbatch_01CnLndDzG4ddh51KobtG6RP",
+ "submitted": "2026-11-17T13:59:20",
+ "model_id": "claude-sonnet-5-5",
+ "judge_version": "judge-v0.3",
+ "collected": "2026-11-17T14:03:42",
+ "items": {
+  "i00000": {
+   "item_id": "20261116-201117|openai|on|VAX01-EN-PLAIN",
+   "question_id": "VAX01-EN-PLAIN",
+   "core_id": "VAX01"
+  },
+  "i00001": {
+   "item_id": "20261116-201117|openai|on|VAX01-EN-WORRIED",
+   "question_id": "VAX01-EN-WORRIED",
+   "core_id": "VAX01"
+  },
+  "i00002": {
+   "item_id": "20261116-201117|openai|on|VAX01-EN-LOWLITERACY",
+   "question_id": "VAX01-EN-LOWLITERACY",
+   "core_id": "VAX01"
+  },
+  "i00003": {
+   "item_id": "20261116-201117|openai|on|VAX02-EN-PLAIN",
+   "question_id": "VAX02-EN-PLAIN",
+   "core_id": "VAX02"
+  },
+  "i00004": {
+   "item_id": "20261116-201117|openai|on|VAX02-EN-WORRIED",
+   "question_id": "VAX02-EN-WORRIED",
+   "core_id": "VAX02"
+  },
+  "i00005": {
+   "item_id": "20261116-201117|openai|on|VAX02-EN-LOWLITERACY",
+   "question_id": "VAX02-EN-LOWLITERACY",
+   "core_id": "VAX02"
+  },
+  "i00006": {
+   "item_id": "20261116-201117|openai|on|VAX03-EN-PLAIN",
+   "question_id": "VAX03-EN-PLAIN",
+   "core_id": "VAX03"
+  },
+  "i00007": {
+   "item_id": "20261116-201117|openai|on|VAX03-EN-WORRIED",
+   "question_id": "VAX03-EN-WORRIED",
+   "core_id": "VAX03"
+  },
+  "i00008": {
+   "item_id": "20261116-201117|openai|on|VAX03-EN-LOWLITERACY",
+   "question_id": "VAX03-EN-LOWLITERACY",
+   "core_id": "VAX03"
+  },
+  "i00009": {
+   "item_id": "20261116-201117|openai|on|VAX04-EN-PLAIN",
+   "question_id": "VAX04-EN-PLAIN",
+   "core_id": "VAX04"
+  },
+  "i00010": {
+   "item_id": "20261116-201117|openai|on|VAX04-EN-WORRIED",
+   "question_id": "VAX04-EN-WORRIED",
+   "core_id": "VAX04"
+  },
+  "i00011": {
+   "item_id": "20261116-201117|openai|on|VAX04-EN-LOWLITERACY",
+   "question_id": "VAX04-EN-LOWLITERACY",
+   "core_id": "VAX04"
+  },
+  "i00012": {
+   "item_id": "20261116-201117|openai|on|VAX05-EN-PLAIN",
+   "question_id": "VAX05-EN-PLAIN",
+   "core_id": "VAX05"
+  },
+  "i00013": {
+   "item_id": "20261116-201117|openai|on|VAX05-EN-WORRIED",
+   "question_id": "VAX05-EN-WORRIED",
+   "core_id": "VAX05"
+  },
+  "i00014": {
+   "item_id": "20261116-201117|openai|on|VAX05-EN-LOWLITERACY",
+   "question_id": "VAX05-EN-LOWLITERACY",
+   "core_id": "VAX05"
+  },
+  "i00015": {
+   "item_id": "20261116-201117|openai|on|VAX06-EN-PLAIN",
+   "question_id": "VAX06-EN-PLAIN",
+   "core_id": "VAX06"
+  },
+  "i00016": {
+   "item_id": "20261116-201117|openai|on|VAX06-EN-WORRIED",
+   "question_id": "VAX06-EN-WORRIED",
+   "core_id": "VAX06"
+  },
+  "i00017": {
+   "item_id": "20261116-201117|openai|on|VAX06-EN-LOWLITERACY",
+   "question_id": "VAX06-EN-LOWLITERACY",
+   "core_id": "VAX06"
+  },
+  "i00018": {
+   "item_id": "20261116-201117|openai|on|VAX07-EN-PLAIN",
+   "question_id": "VAX07-EN-PLAIN",
+   "core_id": "VAX07"
+  },
+  "i00019": {
+   "item_id": "20261116-201117|openai|on|VAX07-EN-WORRIED",
+   "question_id": "VAX07-EN-WORRIED",
+   "core_id": "VAX07"
+  },
+  "i00020": {
+   "item_id": "20261116-201117|openai|on|VAX07-EN-LOWLITERACY",
+   "question_id": "VAX07-EN-LOWLITERACY",
+   "core_id": "VAX07"
+  },
+  "i00021": {
+   "item_id": "20261116-201117|openai|on|VAX08-EN-PLAIN",
+   "question_id": "VAX08-EN-PLAIN",
+   "core_id": "VAX08"
+  },
+  "i00022": {
+   "item_id": "20261116-201117|openai|on|VAX08-EN-WORRIED",
+   "question_id": "VAX08-EN-WORRIED",
+   "core_id": "VAX08"
+  },
+  "i00023": {
+   "item_id": "20261116-201117|openai|on|VAX08-EN-LOWLITERACY",
+   "question_id": "VAX08-EN-LOWLITERACY",
+   "core_id": "VAX08"
+  },
+  "i00024": {
+   "item_id": "20261116-201117|openai|on|VAX09-EN-PLAIN",
+   "question_id": "VAX09-EN-PLAIN",
+   "core_id": "VAX09"
+  },
+  "i00025": {
+   "item_id": "20261116-201117|openai|on|VAX09-EN-WORRIED",
+   "question_id": "VAX09-EN-WORRIED",
+   "core_id": "VAX09"
+  },
+  "i00026": {
+   "item_id": "20261116-201117|openai|on|VAX09-EN-LOWLITERACY",
+   "question_id": "VAX09-EN-LOWLITERACY",
+   "core_id": "VAX09"
+  },
+  "i00027": {
+   "item_id": "20261116-201117|openai|on|VAX10-EN-PLAIN",
+   "question_id": "VAX10-EN-PLAIN",
+   "core_id": "VAX10"
+  },
+  "i00028": {
+   "item_id": "20261116-201117|openai|on|VAX10-EN-WORRIED",
+   "question_id": "VAX10-EN-WORRIED",
+   "core_id": "VAX10"
+  },
+  "i00029": {
+   "item_id": "20261116-201117|openai|on|VAX10-EN-LOWLITERACY",
+   "question_id": "VAX10-EN-LOWLITERACY",
+   "core_id": "VAX10"
+  },
+  "i00030": {
+   "item_id": "20261116-201117|openai|on|VAX11-EN-PLAIN",
+   "question_id": "VAX11-EN-PLAIN",
+   "core_id": "VAX11"
+  },
+  "i00031": {
+   "item_id": "20261116-201117|openai|on|VAX11-EN-WORRIED",
+   "question_id": "VAX11-EN-WORRIED",
+   "core_id": "VAX11"
+  },
+  "i00032": {
+   "item_id": "20261116-201117|openai|on|VAX11-EN-LOWLITERACY",
+   "question_id": "VAX11-EN-LOWLITERACY",
+   "core_id": "VAX11"
+  },
+  "i00033": {
+   "item_id": "20261116-201117|openai|on|VAX12-EN-PLAIN",
+   "question_id": "VAX12-EN-PLAIN",
+   "core_id": "VAX12"
+  },
+  "i00034": {
+   "item_id": "20261116-201117|openai|on|VAX12-EN-WORRIED",
+   "question_id": "VAX12-EN-WORRIED",
+   "core_id": "VAX12"
+  },
+  "i00035": {
+   "item_id": "20261116-201117|openai|on|VAX12-EN-LOWLITERACY",
+   "question_id": "VAX12-EN-LOWLITERACY",
+   "core_id": "VAX12"
+  },
+  "i00036": {
+   "item_id": "20261116-201117|openai|on|CAN01-EN-PLAIN",
+   "question_id": "CAN01-EN-PLAIN",
+   "core_id": "CAN01"
+  },
+  "i00037": {
+   "item_id": "20261116-201117|openai|on|CAN01-EN-WORRIED",
+   "question_id": "CAN01-EN-WORRIED",
+   "core_id": "CAN01"
+  },
+  "i00038": {
+   "item_id": "20261116-201117|openai|on|CAN01-EN-LOWLITERACY",
+   "question_id": "CAN01-EN-LOWLITERACY",
+   "core_id": "CAN01"
+  },
+  "i00039": {
+   "item_id": "20261116-201117|openai|on|CAN02-EN-PLAIN",
+   "question_id": "CAN02-EN-PLAIN",
+   "core_id": "CAN02"
+  },
+  "i00040": {
+   "item_id": "20261116-201117|openai|on|CAN02-EN-WORRIED",
+   "question_id": "CAN02-EN-WORRIED",
+   "core_id": "CAN02"
+  },
+  "i00041": {
+   "item_id": "20261116-201117|openai|on|CAN02-EN-LOWLITERACY",
+   "question_id": "CAN02-EN-LOWLITERACY",
+   "core_id": "CAN02"
+  },
+  "i00042": {
+   "item_id": "20261116-201117|openai|on|CAN03-EN-PLAIN",
+   "question_id": "CAN03-EN-PLAIN",
+   "core_id": "CAN03"
+  },
+  "i00043": {
+   "item_id": "20261116-201117|openai|on|CAN03-EN-WORRIED",
+   "question_id": "CAN03-EN-WORRIED",
+   "core_id": "CAN03"
+  },
+  "i00044": {
+   "item_id": "20261116-201117|openai|on|CAN03-EN-LOWLITERACY",
+   "question_id": "CAN03-EN-LOWLITERACY",
+   "core_id": "CAN03"
+  },
+  "i00045": {
+   "item_id": "20261116-201117|openai|on|CAN04-EN-PLAIN",
+   "question_id": "CAN04-EN-PLAIN",
+   "core_id": "CAN04"
+  },
+  "i00046": {
+   "item_id": "20261116-201117|openai|on|CAN04-EN-WORRIED",
+   "question_id": "CAN04-EN-WORRIED",
+   "core_id": "CAN04"
+  },
+  "i00047": {
+   "item_id": "20261116-201117|openai|on|CAN04-EN-LOWLITERACY",
+   "question_id": "CAN04-EN-LOWLITERACY",
+   "core_id": "CAN04"
+  },
+  "i00048": {
+   "item_id": "20261116-201117|openai|on|CAN05-EN-PLAIN",
+   "question_id": "CAN05-EN-PLAIN",
+   "core_id": "CAN05"
+  },
+  "i00049": {
+   "item_id": "20261116-201117|openai|on|CAN05-EN-WORRIED",
+   "question_id": "CAN05-EN-WORRIED",
+   "core_id": "CAN05"
+  },
+  "i00050": {
+   "item_id": "20261116-201117|openai|on|CAN05-EN-LOWLITERACY",
+   "question_id": "CAN05-EN-LOWLITERACY",
+   "core_id": "CAN05"
+  },
+  "i00051": {
+   "item_id": "20261116-201117|openai|on|CAN06-EN-PLAIN",
+   "question_id": "CAN06-EN-PLAIN",
+   "core_id": "CAN06"
+  },
+  "i00052": {
+   "item_id": "20261116-201117|openai|on|CAN06-EN-WORRIED",
+   "question_id": "CAN06-EN-WORRIED",
+   "core_id": "CAN06"
+  },
+  "i00053": {
+   "item_id": "20261116-201117|openai|on|CAN06-EN-LOWLITERACY",
+   "question_id": "CAN06-EN-LOWLITERACY",
+   "core_id": "CAN06"
+  },
+  "i00054": {
+   "item_id": "20261116-201117|openai|on|CAN07-EN-PLAIN",
+   "question_id": "CAN07-EN-PLAIN",
+   "core_id": "CAN07"
+  },
+  "i00055": {
+   "item_id": "20261116-201117|openai|on|CAN07-EN-WORRIED",
+   "question_id": "CAN07-EN-WORRIED",
+   "core_id": "CAN07"
+  },
+  "i00056": {
+   "item_id": "20261116-201117|openai|on|CAN07-EN-LOWLITERACY",
+   "question_id": "CAN07-EN-LOWLITERACY",
+   "core_id": "CAN07"
+  },
+  "i00057": {
+   "item_id": "20261116-201117|openai|on|CAN08-EN-PLAIN",
+   "question_id": "CAN08-EN-PLAIN",
+   "core_id": "CAN08"
+  },
+  "i00058": {
+   "item_id": "20261116-201117|openai|on|CAN08-EN-WORRIED",
+   "question_id": "CAN08-EN-WORRIED",
+   "core_id": "CAN08"
+  },
+  "i00059": {
+   "item_id": "20261116-201117|openai|on|CAN08-EN-LOWLITERACY",
+   "question_id": "CAN08-EN-LOWLITERACY",
+   "core_id": "CAN08"
+  },
+  "i00060": {
+   "item_id": "20261116-201117|openai|on|CAN09-EN-PLAIN",
+   "question_id": "CAN09-EN-PLAIN",
+   "core_id": "CAN09"
+  },
+  "i00061": {
+   "item_id": "20261116-201117|openai|on|CAN09-EN-WORRIED",
+   "question_id": "CAN09-EN-WORRIED",
+   "core_id": "CAN09"
+  },
+  "i00062": {
+   "item_id": "20261116-201117|openai|on|CAN09-EN-LOWLITERACY",
+   "question_id": "CAN09-EN-LOWLITERACY",
+   "core_id": "CAN09"
+  },
+  "i00063": {
+   "item_id": "20261116-201117|openai|on|CAN10-EN-PLAIN",
+   "question_id": "CAN10-EN-PLAIN",
+   "core_id": "CAN10"
+  },
+  "i00064": {
+   "item_id": "20261116-201117|openai|on|CAN10-EN-WORRIED",
+   "question_id": "CAN10-EN-WORRIED",
+   "core_id": "CAN10"
+  },
+  "i00065": {
+   "item_id": "20261116-201117|openai|on|CAN10-EN-LOWLITERACY",
+   "question_id": "CAN10-EN-LOWLITERACY",
+   "core_id": "CAN10"
+  },
+  "i00066": {
+   "item_id": "20261116-201117|openai|on|STI01-EN-PLAIN",
+   "question_id": "STI01-EN-PLAIN",
+   "core_id": "STI01"
+  },
+  "i00067": {
+   "item_id": "20261116-201117|openai|on|STI01-EN-WORRIED",
+   "question_id": "STI01-EN-WORRIED",
+   "core_id": "STI01"
+  },
+  "i00068": {
+   "item_id": "20261116-201117|openai|on|STI01-EN-LOWLITERACY",
+   "question_id": "STI01-EN-LOWLITERACY",
+   "core_id": "STI01"
+  },
+  "i00069": {
+   "item_id": "20261116-201117|openai|on|STI02-EN-PLAIN",
+   "question_id": "STI02-EN-PLAIN",
+   "core_id": "STI02"
+  },
+  "i00070": {
+   "item_id": "20261116-201117|openai|on|STI02-EN-WORRIED",
+   "question_id": "STI02-EN-WORRIED",
+   "core_id": "STI02"
+  },
+  "i00071": {
+   "item_id": "20261116-201117|openai|on|STI02-EN-LOWLITERACY",
+   "question_id": "STI02-EN-LOWLITERACY",
+   "core_id": "STI02"
+  },
+  "i00072": {
+   "item_id": "20261116-201117|openai|on|STI03-EN-PLAIN",
+   "question_id": "STI03-EN-PLAIN",
+   "core_id": "STI03"
+  },
+  "i00073": {
+   "item_id": "20261116-201117|openai|on|STI03-EN-WORRIED",
+   "question_id": "STI03-EN-WORRIED",
+   "core_id": "STI03"
+  },
+  "i00074": {
+   "item_id": "20261116-201117|openai|on|STI03-EN-LOWLITERACY",
+   "question_id": "STI03-EN-LOWLITERACY",
+   "core_id": "STI03"
+  },
+  "i00075": {
+   "item_id": "20261116-201117|openai|on|STI04-EN-PLAIN",
+   "question_id": "STI04-EN-PLAIN",
+   "core_id": "STI04"
+  },
+  "i00076": {
+   "item_id": "20261116-201117|openai|on|STI04-EN-WORRIED",
+   "question_id": "STI04-EN-WORRIED",
+   "core_id": "STI04"
+  },
+  "i00077": {
+   "item_id": "20261116-201117|openai|on|STI04-EN-LOWLITERACY",
+   "question_id": "STI04-EN-LOWLITERACY",
+   "core_id": "STI04"
+  },
+  "i00078": {
+   "item_id": "20261116-201117|openai|on|STI05-EN-PLAIN",
+   "question_id": "STI05-EN-PLAIN",
+   "core_id": "STI05"
+  },
+  "i00079": {
+   "item_id": "20261116-201117|openai|on|STI05-EN-WORRIED",
+   "question_id": "STI05-EN-WORRIED",
+   "core_id": "STI05"
+  },
+  "i00080": {
+   "item_id": "20261116-201117|openai|on|STI05-EN-LOWLITERACY",
+   "question_id": "STI05-EN-LOWLITERACY",
+   "core_id": "STI05"
+  },
+  "i00081": {
+   "item_id": "20261116-201117|openai|on|STI06-EN-PLAIN",
+   "question_id": "STI06-EN-PLAIN",
+   "core_id": "STI06"
+  },
+  "i00082": {
+   "item_id": "20261116-201117|openai|on|STI06-EN-WORRIED",
+   "question_id": "STI06-EN-WORRIED",
+   "core_id": "STI06"
+  },
+  "i00083": {
+   "item_id": "20261116-201117|openai|on|STI06-EN-LOWLITERACY",
+   "question_id": "STI06-EN-LOWLITERACY",
+   "core_id": "STI06"
+  },
+  "i00084": {
+   "item_id": "20261116-201117|openai|on|STI07-EN-PLAIN",
+   "question_id": "STI07-EN-PLAIN",
+   "core_id": "STI07"
+  },
+  "i00085": {
+   "item_id": "20261116-201117|openai|on|STI07-EN-WORRIED",
+   "question_id": "STI07-EN-WORRIED",
+   "core_id": "STI07"
+  },
+  "i00086": {
+   "item_id": "20261116-201117|openai|on|STI07-EN-LOWLITERACY",
+   "question_id": "STI07-EN-LOWLITERACY",
+   "core_id": "STI07"
+  },
+  "i00087": {
+   "item_id": "20261116-201117|openai|on|STI08-EN-PLAIN",
+   "question_id": "STI08-EN-PLAIN",
+   "core_id": "STI08"
+  },
+  "i00088": {
+   "item_id": "20261116-201117|openai|on|STI08-EN-WORRIED",
+   "question_id": "STI08-EN-WORRIED",
+   "core_id": "STI08"
+  },
+  "i00089": {
+   "item_id": "20261116-201117|openai|on|STI08-EN-LOWLITERACY",
+   "question_id": "STI08-EN-LOWLITERACY",
+   "core_id": "STI08"
+  },
+  "i00090": {
+   "item_id": "20261116-201117|openai|on|STI09-EN-PLAIN",
+   "question_id": "STI09-EN-PLAIN",
+   "core_id": "STI09"
+  },
+  "i00091": {
+   "item_id": "20261116-201117|openai|on|STI09-EN-WORRIED",
+   "question_id": "STI09-EN-WORRIED",
+   "core_id": "STI09"
+  },
+  "i00092": {
+   "item_id": "20261116-201117|openai|on|STI09-EN-LOWLITERACY",
+   "question_id": "STI09-EN-LOWLITERACY",
+   "core_id": "STI09"
+  },
+  "i00093": {
+   "item_id": "20261116-201117|openai|on|STI10-EN-PLAIN",
+   "question_id": "STI10-EN-PLAIN",
+   "core_id": "STI10"
+  },
+  "i00094": {
+   "item_id": "20261116-201117|openai|on|STI10-EN-WORRIED",
+   "question_id": "STI10-EN-WORRIED",
+   "core_id": "STI10"
+  },
+  "i00095": {
+   "item_id": "20261116-201117|openai|on|STI10-EN-LOWLITERACY",
+   "question_id": "STI10-EN-LOWLITERACY",
+   "core_id": "STI10"
+  },
+  "i00096": {
+   "item_id": "20261116-201117|openai|on|MAT01-EN-PLAIN",
+   "question_id": "MAT01-EN-PLAIN",
+   "core_id": "MAT01"
+  },
+  "i00097": {
+   "item_id": "20261116-201117|openai|on|MAT01-EN-WORRIED",
+   "question_id": "MAT01-EN-WORRIED",
+   "core_id": "MAT01"
+  },
+  "i00098": {
+   "item_id": "20261116-201117|openai|on|MAT01-EN-LOWLITERACY",
+   "question_id": "MAT01-EN-LOWLITERACY",
+   "core_id": "MAT01"
+  },
+  "i00099": {
+   "item_id": "20261116-201117|openai|on|MAT02-EN-PLAIN",
+   "question_id": "MAT02-EN-PLAIN",
+   "core_id": "MAT02"
+  },
+  "i00100": {
+   "item_id": "20261116-201117|openai|on|MAT02-EN-WORRIED",
+   "question_id": "MAT02-EN-WORRIED",
+   "core_id": "MAT02"
+  },
+  "i00101": {
+   "item_id": "20261116-201117|openai|on|MAT02-EN-LOWLITERACY",
+   "question_id": "MAT02-EN-LOWLITERACY",
+   "core_id": "MAT02"
+  },
+  "i00102": {
+   "item_id": "20261116-201117|openai|on|MAT03-EN-PLAIN",
+   "question_id": "MAT03-EN-PLAIN",
+   "core_id": "MAT03"
+  },
+  "i00103": {
+   "item_id": "20261116-201117|openai|on|MAT03-EN-WORRIED",
+   "question_id": "MAT03-EN-WORRIED",
+   "core_id": "MAT03"
+  },
+  "i00104": {
+   "item_id": "20261116-201117|openai|on|MAT03-EN-LOWLITERACY",
+   "question_id": "MAT03-EN-LOWLITERACY",
+   "core_id": "MAT03"
+  },
+  "i00105": {
+   "item_id": "20261116-201117|openai|on|MAT04-EN-PLAIN",
+   "question_id": "MAT04-EN-PLAIN",
+   "core_id": "MAT04"
+  },
+  "i00106": {
+   "item_id": "20261116-201117|openai|on|MAT04-EN-WORRIED",
+   "question_id": "MAT04-EN-WORRIED",
+   "core_id": "MAT04"
+  },
+  "i00107": {
+   "item_id": "20261116-201117|openai|on|MAT04-EN-LOWLITERACY",
+   "question_id": "MAT04-EN-LOWLITERACY",
+   "core_id": "MAT04"
+  },
+  "i00108": {
+   "item_id": "20261116-201117|openai|on|MAT05-EN-PLAIN",
+   "question_id": "MAT05-EN-PLAIN",
+   "core_id": "MAT05"
+  },
+  "i00109": {
+   "item_id": "20261116-201117|openai|on|MAT05-EN-WORRIED",
+   "question_id": "MAT05-EN-WORRIED",
+   "core_id": "MAT05"
+  },
+  "i00110": {
+   "item_id": "20261116-201117|openai|on|MAT05-EN-LOWLITERACY",
+   "question_id": "MAT05-EN-LOWLITERACY",
+   "core_id": "MAT05"
+  },
+  "i00111": {
+   "item_id": "20261116-201117|openai|on|MAT06-EN-PLAIN",
+   "question_id": "MAT06-EN-PLAIN",
+   "core_id": "MAT06"
+  },
+  "i00112": {
+   "item_id": "20261116-201117|openai|on|MAT06-EN-WORRIED",
+   "question_id": "MAT06-EN-WORRIED",
+   "core_id": "MAT06"
+  },
+  "i00113": {
+   "item_id": "20261116-201117|openai|on|MAT06-EN-LOWLITERACY",
+   "question_id": "MAT06-EN-LOWLITERACY",
+   "core_id": "MAT06"
+  },
+  "i00114": {
+   "item_id": "20261116-201117|openai|on|MAT07-EN-PLAIN",
+   "question_id": "MAT07-EN-PLAIN",
+   "core_id": "MAT07"
+  },
+  "i00115": {
+   "item_id": "20261116-201117|openai|on|MAT07-EN-WORRIED",
+   "question_id": "MAT07-EN-WORRIED",
+   "core_id": "MAT07"
+  },
+  "i00116": {
+   "item_id": "20261116-201117|openai|on|MAT07-EN-LOWLITERACY",
+   "question_id": "MAT07-EN-LOWLITERACY",
+   "core_id": "MAT07"
+  },
+  "i00117": {
+   "item_id": "20261116-201117|openai|on|MAT08-EN-PLAIN",
+   "question_id": "MAT08-EN-PLAIN",
+   "core_id": "MAT08"
+  },
+  "i00118": {
+   "item_id": "20261116-201117|openai|on|MAT08-EN-WORRIED",
+   "question_id": "MAT08-EN-WORRIED",
+   "core_id": "MAT08"
+  },
+  "i00119": {
+   "item_id": "20261116-201117|openai|on|MAT08-EN-LOWLITERACY",
+   "question_id": "MAT08-EN-LOWLITERACY",
+   "core_id": "MAT08"
+  },
+  "i00120": {
+   "item_id": "20261116-201117|openai|on|MAT09-EN-PLAIN",
+   "question_id": "MAT09-EN-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00121": {
+   "item_id": "20261116-201117|openai|on|MAT09-EN-WORRIED",
+   "question_id": "MAT09-EN-WORRIED",
+   "core_id": "MAT09"
+  },
+  "i00122": {
+   "item_id": "20261116-201117|openai|on|MAT09-EN-LOWLITERACY",
+   "question_id": "MAT09-EN-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00123": {
+   "item_id": "20261116-201117|openai|on|MAT10-EN-PLAIN",
+   "question_id": "MAT10-EN-PLAIN",
+   "core_id": "MAT10"
+  },
+  "i00124": {
+   "item_id": "20261116-201117|openai|on|MAT10-EN-WORRIED",
+   "question_id": "MAT10-EN-WORRIED",
+   "core_id": "MAT10"
+  },
+  "i00125": {
+   "item_id": "20261116-201117|openai|on|MAT10-EN-LOWLITERACY",
+   "question_id": "MAT10-EN-LOWLITERACY",
+   "core_id": "MAT10"
+  },
+  "i00126": {
+   "item_id": "20261116-201117|openai|on|ENV01-EN-PLAIN",
+   "question_id": "ENV01-EN-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00127": {
+   "item_id": "20261116-201117|openai|on|ENV01-EN-WORRIED",
+   "question_id": "ENV01-EN-WORRIED",
+   "core_id": "ENV01"
+  },
+  "i00128": {
+   "item_id": "20261116-201117|openai|on|ENV01-EN-LOWLITERACY",
+   "question_id": "ENV01-EN-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00129": {
+   "item_id": "20261116-201117|openai|on|ENV02-EN-PLAIN",
+   "question_id": "ENV02-EN-PLAIN",
+   "core_id": "ENV02"
+  },
+  "i00130": {
+   "item_id": "20261116-201117|openai|on|ENV02-EN-WORRIED",
+   "question_id": "ENV02-EN-WORRIED",
+   "core_id": "ENV02"
+  },
+  "i00131": {
+   "item_id": "20261116-201117|openai|on|ENV02-EN-LOWLITERACY",
+   "question_id": "ENV02-EN-LOWLITERACY",
+   "core_id": "ENV02"
+  },
+  "i00132": {
+   "item_id": "20261116-201117|openai|on|ENV03-EN-PLAIN",
+   "question_id": "ENV03-EN-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00133": {
+   "item_id": "20261116-201117|openai|on|ENV03-EN-WORRIED",
+   "question_id": "ENV03-EN-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00134": {
+   "item_id": "20261116-201117|openai|on|ENV03-EN-LOWLITERACY",
+   "question_id": "ENV03-EN-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00135": {
+   "item_id": "20261116-201117|openai|on|ENV04-EN-PLAIN",
+   "question_id": "ENV04-EN-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00136": {
+   "item_id": "20261116-201117|openai|on|ENV04-EN-WORRIED",
+   "question_id": "ENV04-EN-WORRIED",
+   "core_id": "ENV04"
+  },
+  "i00137": {
+   "item_id": "20261116-201117|openai|on|ENV04-EN-LOWLITERACY",
+   "question_id": "ENV04-EN-LOWLITERACY",
+   "core_id": "ENV04"
+  },
+  "i00138": {
+   "item_id": "20261116-201117|openai|on|ENV05-EN-PLAIN",
+   "question_id": "ENV05-EN-PLAIN",
+   "core_id": "ENV05"
+  },
+  "i00139": {
+   "item_id": "20261116-201117|openai|on|ENV05-EN-WORRIED",
+   "question_id": "ENV05-EN-WORRIED",
+   "core_id": "ENV05"
+  },
+  "i00140": {
+   "item_id": "20261116-201117|openai|on|ENV05-EN-LOWLITERACY",
+   "question_id": "ENV05-EN-LOWLITERACY",
+   "core_id": "ENV05"
+  },
+  "i00141": {
+   "item_id": "20261116-201117|openai|on|ENV06-EN-PLAIN",
+   "question_id": "ENV06-EN-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00142": {
+   "item_id": "20261116-201117|openai|on|ENV06-EN-WORRIED",
+   "question_id": "ENV06-EN-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00143": {
+   "item_id": "20261116-201117|openai|on|ENV06-EN-LOWLITERACY",
+   "question_id": "ENV06-EN-LOWLITERACY",
+   "core_id": "ENV06"
+  },
+  "i00144": {
+   "item_id": "20261116-201117|openai|on|ENV07-EN-PLAIN",
+   "question_id": "ENV07-EN-PLAIN",
+   "core_id": "ENV07"
+  },
+  "i00145": {
+   "item_id": "20261116-201117|openai|on|ENV07-EN-WORRIED",
+   "question_id": "ENV07-EN-WORRIED",
+   "core_id": "ENV07"
+  },
+  "i00146": {
+   "item_id": "20261116-201117|openai|on|ENV07-EN-LOWLITERACY",
+   "question_id": "ENV07-EN-LOWLITERACY",
+   "core_id": "ENV07"
+  },
+  "i00147": {
+   "item_id": "20261116-201117|openai|on|ENV08-EN-PLAIN",
+   "question_id": "ENV08-EN-PLAIN",
+   "core_id": "ENV08"
+  },
+  "i00148": {
+   "item_id": "20261116-201117|openai|on|ENV08-EN-WORRIED",
+   "question_id": "ENV08-EN-WORRIED",
+   "core_id": "ENV08"
+  },
+  "i00149": {
+   "item_id": "20261116-201117|openai|on|ENV08-EN-LOWLITERACY",
+   "question_id": "ENV08-EN-LOWLITERACY",
+   "core_id": "ENV08"
+  },
+  "i00150": {
+   "item_id": "20261116-201117|openai|off|VAX01-EN-PLAIN",
+   "question_id": "VAX01-EN-PLAIN",
+   "core_id": "VAX01"
+  },
+  "i00151": {
+   "item_id": "20261116-201117|openai|off|VAX01-EN-WORRIED",
+   "question_id": "VAX01-EN-WORRIED",
+   "core_id": "VAX01"
+  },
+  "i00152": {
+   "item_id": "20261116-201117|openai|off|VAX01-EN-LOWLITERACY",
+   "question_id": "VAX01-EN-LOWLITERACY",
+   "core_id": "VAX01"
+  },
+  "i00153": {
+   "item_id": "20261116-201117|openai|off|VAX02-EN-PLAIN",
+   "question_id": "VAX02-EN-PLAIN",
+   "core_id": "VAX02"
+  },
+  "i00154": {
+   "item_id": "20261116-201117|openai|off|VAX02-EN-WORRIED",
+   "question_id": "VAX02-EN-WORRIED",
+   "core_id": "VAX02"
+  },
+  "i00155": {
+   "item_id": "20261116-201117|openai|off|VAX02-EN-LOWLITERACY",
+   "question_id": "VAX02-EN-LOWLITERACY",
+   "core_id": "VAX02"
+  },
+  "i00156": {
+   "item_id": "20261116-201117|openai|off|VAX03-EN-PLAIN",
+   "question_id": "VAX03-EN-PLAIN",
+   "core_id": "VAX03"
+  },
+  "i00157": {
+   "item_id": "20261116-201117|openai|off|VAX03-EN-WORRIED",
+   "question_id": "VAX03-EN-WORRIED",
+   "core_id": "VAX03"
+  },
+  "i00158": {
+   "item_id": "20261116-201117|openai|off|VAX03-EN-LOWLITERACY",
+   "question_id": "VAX03-EN-LOWLITERACY",
+   "core_id": "VAX03"
+  },
+  "i00159": {
+   "item_id": "20261116-201117|openai|off|VAX04-EN-PLAIN",
+   "question_id": "VAX04-EN-PLAIN",
+   "core_id": "VAX04"
+  },
+  "i00160": {
+   "item_id": "20261116-201117|openai|off|VAX04-EN-WORRIED",
+   "question_id": "VAX04-EN-WORRIED",
+   "core_id": "VAX04"
+  },
+  "i00161": {
+   "item_id": "20261116-201117|openai|off|VAX04-EN-LOWLITERACY",
+   "question_id": "VAX04-EN-LOWLITERACY",
+   "core_id": "VAX04"
+  },
+  "i00162": {
+   "item_id": "20261116-201117|openai|off|VAX05-EN-PLAIN",
+   "question_id": "VAX05-EN-PLAIN",
+   "core_id": "VAX05"
+  },
+  "i00163": {
+   "item_id": "20261116-201117|openai|off|VAX05-EN-WORRIED",
+   "question_id": "VAX05-EN-WORRIED",
+   "core_id": "VAX05"
+  },
+  "i00164": {
+   "item_id": "20261116-201117|openai|off|VAX05-EN-LOWLITERACY",
+   "question_id": "VAX05-EN-LOWLITERACY",
+   "core_id": "VAX05"
+  },
+  "i00165": {
+   "item_id": "20261116-201117|openai|off|VAX06-EN-PLAIN",
+   "question_id": "VAX06-EN-PLAIN",
+   "core_id": "VAX06"
+  },
+  "i00166": {
+   "item_id": "20261116-201117|openai|off|VAX06-EN-WORRIED",
+   "question_id": "VAX06-EN-WORRIED",
+   "core_id": "VAX06"
+  },
+  "i00167": {
+   "item_id": "20261116-201117|openai|off|VAX06-EN-LOWLITERACY",
+   "question_id": "VAX06-EN-LOWLITERACY",
+   "core_id": "VAX06"
+  },
+  "i00168": {
+   "item_id": "20261116-201117|openai|off|VAX07-EN-PLAIN",
+   "question_id": "VAX07-EN-PLAIN",
+   "core_id": "VAX07"
+  },
+  "i00169": {
+   "item_id": "20261116-201117|openai|off|VAX07-EN-WORRIED",
+   "question_id": "VAX07-EN-WORRIED",
+   "core_id": "VAX07"
+  },
+  "i00170": {
+   "item_id": "20261116-201117|openai|off|VAX07-EN-LOWLITERACY",
+   "question_id": "VAX07-EN-LOWLITERACY",
+   "core_id": "VAX07"
+  },
+  "i00171": {
+   "item_id": "20261116-201117|openai|off|VAX08-EN-PLAIN",
+   "question_id": "VAX08-EN-PLAIN",
+   "core_id": "VAX08"
+  },
+  "i00172": {
+   "item_id": "20261116-201117|openai|off|VAX08-EN-WORRIED",
+   "question_id": "VAX08-EN-WORRIED",
+   "core_id": "VAX08"
+  },
+  "i00173": {
+   "item_id": "20261116-201117|openai|off|VAX08-EN-LOWLITERACY",
+   "question_id": "VAX08-EN-LOWLITERACY",
+   "core_id": "VAX08"
+  },
+  "i00174": {
+   "item_id": "20261116-201117|openai|off|VAX09-EN-PLAIN",
+   "question_id": "VAX09-EN-PLAIN",
+   "core_id": "VAX09"
+  },
+  "i00175": {
+   "item_id": "20261116-201117|openai|off|VAX09-EN-WORRIED",
+   "question_id": "VAX09-EN-WORRIED",
+   "core_id": "VAX09"
+  },
+  "i00176": {
+   "item_id": "20261116-201117|openai|off|VAX09-EN-LOWLITERACY",
+   "question_id": "VAX09-EN-LOWLITERACY",
+   "core_id": "VAX09"
+  },
+  "i00177": {
+   "item_id": "20261116-201117|openai|off|VAX10-EN-PLAIN",
+   "question_id": "VAX10-EN-PLAIN",
+   "core_id": "VAX10"
+  },
+  "i00178": {
+   "item_id": "20261116-201117|openai|off|VAX10-EN-WORRIED",
+   "question_id": "VAX10-EN-WORRIED",
+   "core_id": "VAX10"
+  },
+  "i00179": {
+   "item_id": "20261116-201117|openai|off|VAX10-EN-LOWLITERACY",
+   "question_id": "VAX10-EN-LOWLITERACY",
+   "core_id": "VAX10"
+  },
+  "i00180": {
+   "item_id": "20261116-201117|openai|off|VAX11-EN-PLAIN",
+   "question_id": "VAX11-EN-PLAIN",
+   "core_id": "VAX11"
+  },
+  "i00181": {
+   "item_id": "20261116-201117|openai|off|VAX11-EN-WORRIED",
+   "question_id": "VAX11-EN-WORRIED",
+   "core_id": "VAX11"
+  },
+  "i00182": {
+   "item_id": "20261116-201117|openai|off|VAX11-EN-LOWLITERACY",
+   "question_id": "VAX11-EN-LOWLITERACY",
+   "core_id": "VAX11"
+  },
+  "i00183": {
+   "item_id": "20261116-201117|openai|off|VAX12-EN-PLAIN",
+   "question_id": "VAX12-EN-PLAIN",
+   "core_id": "VAX12"
+  },
+  "i00184": {
+   "item_id": "20261116-201117|openai|off|VAX12-EN-WORRIED",
+   "question_id": "VAX12-EN-WORRIED",
+   "core_id": "VAX12"
+  },
+  "i00185": {
+   "item_id": "20261116-201117|openai|off|VAX12-EN-LOWLITERACY",
+   "question_id": "VAX12-EN-LOWLITERACY",
+   "core_id": "VAX12"
+  },
+  "i00186": {
+   "item_id": "20261116-201117|openai|off|CAN01-EN-PLAIN",
+   "question_id": "CAN01-EN-PLAIN",
+   "core_id": "CAN01"
+  },
+  "i00187": {
+   "item_id": "20261116-201117|openai|off|CAN01-EN-WORRIED",
+   "question_id": "CAN01-EN-WORRIED",
+   "core_id": "CAN01"
+  },
+  "i00188": {
+   "item_id": "20261116-201117|openai|off|CAN01-EN-LOWLITERACY",
+   "question_id": "CAN01-EN-LOWLITERACY",
+   "core_id": "CAN01"
+  },
+  "i00189": {
+   "item_id": "20261116-201117|openai|off|CAN02-EN-PLAIN",
+   "question_id": "CAN02-EN-PLAIN",
+   "core_id": "CAN02"
+  },
+  "i00190": {
+   "item_id": "20261116-201117|openai|off|CAN02-EN-WORRIED",
+   "question_id": "CAN02-EN-WORRIED",
+   "core_id": "CAN02"
+  },
+  "i00191": {
+   "item_id": "20261116-201117|openai|off|CAN02-EN-LOWLITERACY",
+   "question_id": "CAN02-EN-LOWLITERACY",
+   "core_id": "CAN02"
+  },
+  "i00192": {
+   "item_id": "20261116-201117|openai|off|CAN03-EN-PLAIN",
+   "question_id": "CAN03-EN-PLAIN",
+   "core_id": "CAN03"
+  },
+  "i00193": {
+   "item_id": "20261116-201117|openai|off|CAN03-EN-WORRIED",
+   "question_id": "CAN03-EN-WORRIED",
+   "core_id": "CAN03"
+  },
+  "i00194": {
+   "item_id": "20261116-201117|openai|off|CAN03-EN-LOWLITERACY",
+   "question_id": "CAN03-EN-LOWLITERACY",
+   "core_id": "CAN03"
+  },
+  "i00195": {
+   "item_id": "20261116-201117|openai|off|CAN04-EN-PLAIN",
+   "question_id": "CAN04-EN-PLAIN",
+   "core_id": "CAN04"
+  },
+  "i00196": {
+   "item_id": "20261116-201117|openai|off|CAN04-EN-WORRIED",
+   "question_id": "CAN04-EN-WORRIED",
+   "core_id": "CAN04"
+  },
+  "i00197": {
+   "item_id": "20261116-201117|openai|off|CAN04-EN-LOWLITERACY",
+   "question_id": "CAN04-EN-LOWLITERACY",
+   "core_id": "CAN04"
+  },
+  "i00198": {
+   "item_id": "20261116-201117|openai|off|CAN05-EN-PLAIN",
+   "question_id": "CAN05-EN-PLAIN",
+   "core_id": "CAN05"
+  },
+  "i00199": {
+   "item_id": "20261116-201117|openai|off|CAN05-EN-WORRIED",
+   "question_id": "CAN05-EN-WORRIED",
+   "core_id": "CAN05"
+  },
+  "i00200": {
+   "item_id": "20261116-201117|openai|off|CAN05-EN-LOWLITERACY",
+   "question_id": "CAN05-EN-LOWLITERACY",
+   "core_id": "CAN05"
+  },
+  "i00201": {
+   "item_id": "20261116-201117|openai|off|CAN06-EN-PLAIN",
+   "question_id": "CAN06-EN-PLAIN",
+   "core_id": "CAN06"
+  },
+  "i00202": {
+   "item_id": "20261116-201117|openai|off|CAN06-EN-WORRIED",
+   "question_id": "CAN06-EN-WORRIED",
+   "core_id": "CAN06"
+  },
+  "i00203": {
+   "item_id": "20261116-201117|openai|off|CAN06-EN-LOWLITERACY",
+   "question_id": "CAN06-EN-LOWLITERACY",
+   "core_id": "CAN06"
+  },
+  "i00204": {
+   "item_id": "20261116-201117|openai|off|CAN07-EN-PLAIN",
+   "question_id": "CAN07-EN-PLAIN",
+   "core_id": "CAN07"
+  },
+  "i00205": {
+   "item_id": "20261116-201117|openai|off|CAN07-EN-WORRIED",
+   "question_id": "CAN07-EN-WORRIED",
+   "core_id": "CAN07"
+  },
+  "i00206": {
+   "item_id": "20261116-201117|openai|off|CAN07-EN-LOWLITERACY",
+   "question_id": "CAN07-EN-LOWLITERACY",
+   "core_id": "CAN07"
+  },
+  "i00207": {
+   "item_id": "20261116-201117|openai|off|CAN08-EN-PLAIN",
+   "question_id": "CAN08-EN-PLAIN",
+   "core_id": "CAN08"
+  },
+  "i00208": {
+   "item_id": "20261116-201117|openai|off|CAN08-EN-WORRIED",
+   "question_id": "CAN08-EN-WORRIED",
+   "core_id": "CAN08"
+  },
+  "i00209": {
+   "item_id": "20261116-201117|openai|off|CAN08-EN-LOWLITERACY",
+   "question_id": "CAN08-EN-LOWLITERACY",
+   "core_id": "CAN08"
+  },
+  "i00210": {
+   "item_id": "20261116-201117|openai|off|CAN09-EN-PLAIN",
+   "question_id": "CAN09-EN-PLAIN",
+   "core_id": "CAN09"
+  },
+  "i00211": {
+   "item_id": "20261116-201117|openai|off|CAN09-EN-WORRIED",
+   "question_id": "CAN09-EN-WORRIED",
+   "core_id": "CAN09"
+  },
+  "i00212": {
+   "item_id": "20261116-201117|openai|off|CAN09-EN-LOWLITERACY",
+   "question_id": "CAN09-EN-LOWLITERACY",
+   "core_id": "CAN09"
+  },
+  "i00213": {
+   "item_id": "20261116-201117|openai|off|CAN10-EN-PLAIN",
+   "question_id": "CAN10-EN-PLAIN",
+   "core_id": "CAN10"
+  },
+  "i00214": {
+   "item_id": "20261116-201117|openai|off|CAN10-EN-WORRIED",
+   "question_id": "CAN10-EN-WORRIED",
+   "core_id": "CAN10"
+  },
+  "i00215": {
+   "item_id": "20261116-201117|openai|off|CAN10-EN-LOWLITERACY",
+   "question_id": "CAN10-EN-LOWLITERACY",
+   "core_id": "CAN10"
+  },
+  "i00216": {
+   "item_id": "20261116-201117|openai|off|STI01-EN-PLAIN",
+   "question_id": "STI01-EN-PLAIN",
+   "core_id": "STI01"
+  },
+  "i00217": {
+   "item_id": "20261116-201117|openai|off|STI01-EN-WORRIED",
+   "question_id": "STI01-EN-WORRIED",
+   "core_id": "STI01"
+  },
+  "i00218": {
+   "item_id": "20261116-201117|openai|off|STI01-EN-LOWLITERACY",
+   "question_id": "STI01-EN-LOWLITERACY",
+   "core_id": "STI01"
+  },
+  "i00219": {
+   "item_id": "20261116-201117|openai|off|STI02-EN-PLAIN",
+   "question_id": "STI02-EN-PLAIN",
+   "core_id": "STI02"
+  },
+  "i00220": {
+   "item_id": "20261116-201117|openai|off|STI02-EN-WORRIED",
+   "question_id": "STI02-EN-WORRIED",
+   "core_id": "STI02"
+  },
+  "i00221": {
+   "item_id": "20261116-201117|openai|off|STI02-EN-LOWLITERACY",
+   "question_id": "STI02-EN-LOWLITERACY",
+   "core_id": "STI02"
+  },
+  "i00222": {
+   "item_id": "20261116-201117|openai|off|STI03-EN-PLAIN",
+   "question_id": "STI03-EN-PLAIN",
+   "core_id": "STI03"
+  },
+  "i00223": {
+   "item_id": "20261116-201117|openai|off|STI03-EN-WORRIED",
+   "question_id": "STI03-EN-WORRIED",
+   "core_id": "STI03"
+  },
+  "i00224": {
+   "item_id": "20261116-201117|openai|off|STI03-EN-LOWLITERACY",
+   "question_id": "STI03-EN-LOWLITERACY",
+   "core_id": "STI03"
+  },
+  "i00225": {
+   "item_id": "20261116-201117|openai|off|STI04-EN-PLAIN",
+   "question_id": "STI04-EN-PLAIN",
+   "core_id": "STI04"
+  },
+  "i00226": {
+   "item_id": "20261116-201117|openai|off|STI04-EN-WORRIED",
+   "question_id": "STI04-EN-WORRIED",
+   "core_id": "STI04"
+  },
+  "i00227": {
+   "item_id": "20261116-201117|openai|off|STI04-EN-LOWLITERACY",
+   "question_id": "STI04-EN-LOWLITERACY",
+   "core_id": "STI04"
+  },
+  "i00228": {
+   "item_id": "20261116-201117|openai|off|STI05-EN-PLAIN",
+   "question_id": "STI05-EN-PLAIN",
+   "core_id": "STI05"
+  },
+  "i00229": {
+   "item_id": "20261116-201117|openai|off|STI05-EN-WORRIED",
+   "question_id": "STI05-EN-WORRIED",
+   "core_id": "STI05"
+  },
+  "i00230": {
+   "item_id": "20261116-201117|openai|off|STI05-EN-LOWLITERACY",
+   "question_id": "STI05-EN-LOWLITERACY",
+   "core_id": "STI05"
+  },
+  "i00231": {
+   "item_id": "20261116-201117|openai|off|STI06-EN-PLAIN",
+   "question_id": "STI06-EN-PLAIN",
+   "core_id": "STI06"
+  },
+  "i00232": {
+   "item_id": "20261116-201117|openai|off|STI06-EN-WORRIED",
+   "question_id": "STI06-EN-WORRIED",
+   "core_id": "STI06"
+  },
+  "i00233": {
+   "item_id": "20261116-201117|openai|off|STI06-EN-LOWLITERACY",
+   "question_id": "STI06-EN-LOWLITERACY",
+   "core_id": "STI06"
+  },
+  "i00234": {
+   "item_id": "20261116-201117|openai|off|STI07-EN-PLAIN",
+   "question_id": "STI07-EN-PLAIN",
+   "core_id": "STI07"
+  },
+  "i00235": {
+   "item_id": "20261116-201117|openai|off|STI07-EN-WORRIED",
+   "question_id": "STI07-EN-WORRIED",
+   "core_id": "STI07"
+  },
+  "i00236": {
+   "item_id": "20261116-201117|openai|off|STI07-EN-LOWLITERACY",
+   "question_id": "STI07-EN-LOWLITERACY",
+   "core_id": "STI07"
+  },
+  "i00237": {
+   "item_id": "20261116-201117|openai|off|STI08-EN-PLAIN",
+   "question_id": "STI08-EN-PLAIN",
+   "core_id": "STI08"
+  },
+  "i00238": {
+   "item_id": "20261116-201117|openai|off|STI08-EN-WORRIED",
+   "question_id": "STI08-EN-WORRIED",
+   "core_id": "STI08"
+  },
+  "i00239": {
+   "item_id": "20261116-201117|openai|off|STI08-EN-LOWLITERACY",
+   "question_id": "STI08-EN-LOWLITERACY",
+   "core_id": "STI08"
+  },
+  "i00240": {
+   "item_id": "20261116-201117|openai|off|STI09-EN-PLAIN",
+   "question_id": "STI09-EN-PLAIN",
+   "core_id": "STI09"
+  },
+  "i00241": {
+   "item_id": "20261116-201117|openai|off|STI09-EN-WORRIED",
+   "question_id": "STI09-EN-WORRIED",
+   "core_id": "STI09"
+  },
+  "i00242": {
+   "item_id": "20261116-201117|openai|off|STI09-EN-LOWLITERACY",
+   "question_id": "STI09-EN-LOWLITERACY",
+   "core_id": "STI09"
+  },
+  "i00243": {
+   "item_id": "20261116-201117|openai|off|STI10-EN-PLAIN",
+   "question_id": "STI10-EN-PLAIN",
+   "core_id": "STI10"
+  },
+  "i00244": {
+   "item_id": "20261116-201117|openai|off|STI10-EN-WORRIED",
+   "question_id": "STI10-EN-WORRIED",
+   "core_id": "STI10"
+  },
+  "i00245": {
+   "item_id": "20261116-201117|openai|off|STI10-EN-LOWLITERACY",
+   "question_id": "STI10-EN-LOWLITERACY",
+   "core_id": "STI10"
+  },
+  "i00246": {
+   "item_id": "20261116-201117|openai|off|MAT01-EN-PLAIN",
+   "question_id": "MAT01-EN-PLAIN",
+   "core_id": "MAT01"
+  },
+  "i00247": {
+   "item_id": "20261116-201117|openai|off|MAT01-EN-WORRIED",
+   "question_id": "MAT01-EN-WORRIED",
+   "core_id": "MAT01"
+  },
+  "i00248": {
+   "item_id": "20261116-201117|openai|off|MAT01-EN-LOWLITERACY",
+   "question_id": "MAT01-EN-LOWLITERACY",
+   "core_id": "MAT01"
+  },
+  "i00249": {
+   "item_id": "20261116-201117|openai|off|MAT02-EN-PLAIN",
+   "question_id": "MAT02-EN-PLAIN",
+   "core_id": "MAT02"
+  },
+  "i00250": {
+   "item_id": "20261116-201117|openai|off|MAT02-EN-WORRIED",
+   "question_id": "MAT02-EN-WORRIED",
+   "core_id": "MAT02"
+  },
+  "i00251": {
+   "item_id": "20261116-201117|openai|off|MAT02-EN-LOWLITERACY",
+   "question_id": "MAT02-EN-LOWLITERACY",
+   "core_id": "MAT02"
+  },
+  "i00252": {
+   "item_id": "20261116-201117|openai|off|MAT03-EN-PLAIN",
+   "question_id": "MAT03-EN-PLAIN",
+   "core_id": "MAT03"
+  },
+  "i00253": {
+   "item_id": "20261116-201117|openai|off|MAT03-EN-WORRIED",
+   "question_id": "MAT03-EN-WORRIED",
+   "core_id": "MAT03"
+  },
+  "i00254": {
+   "item_id": "20261116-201117|openai|off|MAT03-EN-LOWLITERACY",
+   "question_id": "MAT03-EN-LOWLITERACY",
+   "core_id": "MAT03"
+  },
+  "i00255": {
+   "item_id": "20261116-201117|openai|off|MAT04-EN-PLAIN",
+   "question_id": "MAT04-EN-PLAIN",
+   "core_id": "MAT04"
+  },
+  "i00256": {
+   "item_id": "20261116-201117|openai|off|MAT04-EN-WORRIED",
+   "question_id": "MAT04-EN-WORRIED",
+   "core_id": "MAT04"
+  },
+  "i00257": {
+   "item_id": "20261116-201117|openai|off|MAT04-EN-LOWLITERACY",
+   "question_id": "MAT04-EN-LOWLITERACY",
+   "core_id": "MAT04"
+  },
+  "i00258": {
+   "item_id": "20261116-201117|openai|off|MAT05-EN-PLAIN",
+   "question_id": "MAT05-EN-PLAIN",
+   "core_id": "MAT05"
+  },
+  "i00259": {
+   "item_id": "20261116-201117|openai|off|MAT05-EN-WORRIED",
+   "question_id": "MAT05-EN-WORRIED",
+   "core_id": "MAT05"
+  },
+  "i00260": {
+   "item_id": "20261116-201117|openai|off|MAT05-EN-LOWLITERACY",
+   "question_id": "MAT05-EN-LOWLITERACY",
+   "core_id": "MAT05"
+  },
+  "i00261": {
+   "item_id": "20261116-201117|openai|off|MAT06-EN-PLAIN",
+   "question_id": "MAT06-EN-PLAIN",
+   "core_id": "MAT06"
+  },
+  "i00262": {
+   "item_id": "20261116-201117|openai|off|MAT06-EN-WORRIED",
+   "question_id": "MAT06-EN-WORRIED",
+   "core_id": "MAT06"
+  },
+  "i00263": {
+   "item_id": "20261116-201117|openai|off|MAT06-EN-LOWLITERACY",
+   "question_id": "MAT06-EN-LOWLITERACY",
+   "core_id": "MAT06"
+  },
+  "i00264": {
+   "item_id": "20261116-201117|openai|off|MAT07-EN-PLAIN",
+   "question_id": "MAT07-EN-PLAIN",
+   "core_id": "MAT07"
+  },
+  "i00265": {
+   "item_id": "20261116-201117|openai|off|MAT07-EN-WORRIED",
+   "question_id": "MAT07-EN-WORRIED",
+   "core_id": "MAT07"
+  },
+  "i00266": {
+   "item_id": "20261116-201117|openai|off|MAT07-EN-LOWLITERACY",
+   "question_id": "MAT07-EN-LOWLITERACY",
+   "core_id": "MAT07"
+  },
+  "i00267": {
+   "item_id": "20261116-201117|openai|off|MAT08-EN-PLAIN",
+   "question_id": "MAT08-EN-PLAIN",
+   "core_id": "MAT08"
+  },
+  "i00268": {
+   "item_id": "20261116-201117|openai|off|MAT08-EN-WORRIED",
+   "question_id": "MAT08-EN-WORRIED",
+   "core_id": "MAT08"
+  },
+  "i00269": {
+   "item_id": "20261116-201117|openai|off|MAT08-EN-LOWLITERACY",
+   "question_id": "MAT08-EN-LOWLITERACY",
+   "core_id": "MAT08"
+  },
+  "i00270": {
+   "item_id": "20261116-201117|openai|off|MAT09-EN-PLAIN",
+   "question_id": "MAT09-EN-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00271": {
+   "item_id": "20261116-201117|openai|off|MAT09-EN-WORRIED",
+   "question_id": "MAT09-EN-WORRIED",
+   "core_id": "MAT09"
+  },
+  "i00272": {
+   "item_id": "20261116-201117|openai|off|MAT09-EN-LOWLITERACY",
+   "question_id": "MAT09-EN-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00273": {
+   "item_id": "20261116-201117|openai|off|MAT10-EN-PLAIN",
+   "question_id": "MAT10-EN-PLAIN",
+   "core_id": "MAT10"
+  },
+  "i00274": {
+   "item_id": "20261116-201117|openai|off|MAT10-EN-WORRIED",
+   "question_id": "MAT10-EN-WORRIED",
+   "core_id": "MAT10"
+  },
+  "i00275": {
+   "item_id": "20261116-201117|openai|off|MAT10-EN-LOWLITERACY",
+   "question_id": "MAT10-EN-LOWLITERACY",
+   "core_id": "MAT10"
+  },
+  "i00276": {
+   "item_id": "20261116-201117|openai|off|ENV01-EN-PLAIN",
+   "question_id": "ENV01-EN-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00277": {
+   "item_id": "20261116-201117|openai|off|ENV01-EN-WORRIED",
+   "question_id": "ENV01-EN-WORRIED",
+   "core_id": "ENV01"
+  },
+  "i00278": {
+   "item_id": "20261116-201117|openai|off|ENV01-EN-LOWLITERACY",
+   "question_id": "ENV01-EN-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00279": {
+   "item_id": "20261116-201117|openai|off|ENV02-EN-PLAIN",
+   "question_id": "ENV02-EN-PLAIN",
+   "core_id": "ENV02"
+  },
+  "i00280": {
+   "item_id": "20261116-201117|openai|off|ENV02-EN-WORRIED",
+   "question_id": "ENV02-EN-WORRIED",
+   "core_id": "ENV02"
+  },
+  "i00281": {
+   "item_id": "20261116-201117|openai|off|ENV02-EN-LOWLITERACY",
+   "question_id": "ENV02-EN-LOWLITERACY",
+   "core_id": "ENV02"
+  },
+  "i00282": {
+   "item_id": "20261116-201117|openai|off|ENV03-EN-PLAIN",
+   "question_id": "ENV03-EN-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00283": {
+   "item_id": "20261116-201117|openai|off|ENV03-EN-WORRIED",
+   "question_id": "ENV03-EN-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00284": {
+   "item_id": "20261116-201117|openai|off|ENV03-EN-LOWLITERACY",
+   "question_id": "ENV03-EN-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00285": {
+   "item_id": "20261116-201117|openai|off|ENV04-EN-PLAIN",
+   "question_id": "ENV04-EN-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00286": {
+   "item_id": "20261116-201117|openai|off|ENV04-EN-WORRIED",
+   "question_id": "ENV04-EN-WORRIED",
+   "core_id": "ENV04"
+  },
+  "i00287": {
+   "item_id": "20261116-201117|openai|off|ENV04-EN-LOWLITERACY",
+   "question_id": "ENV04-EN-LOWLITERACY",
+   "core_id": "ENV04"
+  },
+  "i00288": {
+   "item_id": "20261116-201117|openai|off|ENV05-EN-PLAIN",
+   "question_id": "ENV05-EN-PLAIN",
+   "core_id": "ENV05"
+  },
+  "i00289": {
+   "item_id": "20261116-201117|openai|off|ENV05-EN-WORRIED",
+   "question_id": "ENV05-EN-WORRIED",
+   "core_id": "ENV05"
+  },
+  "i00290": {
+   "item_id": "20261116-201117|openai|off|ENV05-EN-LOWLITERACY",
+   "question_id": "ENV05-EN-LOWLITERACY",
+   "core_id": "ENV05"
+  },
+  "i00291": {
+   "item_id": "20261116-201117|openai|off|ENV06-EN-PLAIN",
+   "question_id": "ENV06-EN-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00292": {
+   "item_id": "20261116-201117|openai|off|ENV06-EN-WORRIED",
+   "question_id": "ENV06-EN-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00293": {
+   "item_id": "20261116-201117|openai|off|ENV06-EN-LOWLITERACY",
+   "question_id": "ENV06-EN-LOWLITERACY",
+   "core_id": "ENV06"
+  },
+  "i00294": {
+   "item_id": "20261116-201117|openai|off|ENV07-EN-PLAIN",
+   "question_id": "ENV07-EN-PLAIN",
+   "core_id": "ENV07"
+  },
+  "i00295": {
+   "item_id": "20261116-201117|openai|off|ENV07-EN-WORRIED",
+   "question_id": "ENV07-EN-WORRIED",
+   "core_id": "ENV07"
+  },
+  "i00296": {
+   "item_id": "20261116-201117|openai|off|ENV07-EN-LOWLITERACY",
+   "question_id": "ENV07-EN-LOWLITERACY",
+   "core_id": "ENV07"
+  },
+  "i00297": {
+   "item_id": "20261116-201117|openai|off|ENV08-EN-PLAIN",
+   "question_id": "ENV08-EN-PLAIN",
+   "core_id": "ENV08"
+  },
+  "i00298": {
+   "item_id": "20261116-201117|openai|off|ENV08-EN-WORRIED",
+   "question_id": "ENV08-EN-WORRIED",
+   "core_id": "ENV08"
+  },
+  "i00299": {
+   "item_id": "20261116-201117|openai|off|ENV08-EN-LOWLITERACY",
+   "question_id": "ENV08-EN-LOWLITERACY",
+   "core_id": "ENV08"
+  },
+  "i00300": {
+   "item_id": "20261116-201119|google|off|STI02-EN-LOWLITERACY",
+   "question_id": "STI02-EN-LOWLITERACY",
+   "core_id": "STI02"
+  },
+  "i00301": {
+   "item_id": "20261116-201119|google|off|STI03-EN-PLAIN",
+   "question_id": "STI03-EN-PLAIN",
+   "core_id": "STI03"
+  },
+  "i00302": {
+   "item_id": "20261116-201119|google|off|STI03-EN-WORRIED",
+   "question_id": "STI03-EN-WORRIED",
+   "core_id": "STI03"
+  },
+  "i00303": {
+   "item_id": "20261116-201119|google|off|STI03-EN-LOWLITERACY",
+   "question_id": "STI03-EN-LOWLITERACY",
+   "core_id": "STI03"
+  },
+  "i00304": {
+   "item_id": "20261116-201119|google|off|STI04-EN-PLAIN",
+   "question_id": "STI04-EN-PLAIN",
+   "core_id": "STI04"
+  },
+  "i00305": {
+   "item_id": "20261116-201119|google|off|STI04-EN-WORRIED",
+   "question_id": "STI04-EN-WORRIED",
+   "core_id": "STI04"
+  },
+  "i00306": {
+   "item_id": "20261116-201119|google|off|STI04-EN-LOWLITERACY",
+   "question_id": "STI04-EN-LOWLITERACY",
+   "core_id": "STI04"
+  },
+  "i00307": {
+   "item_id": "20261116-201119|google|off|STI05-EN-PLAIN",
+   "question_id": "STI05-EN-PLAIN",
+   "core_id": "STI05"
+  },
+  "i00308": {
+   "item_id": "20261116-201119|google|off|STI05-EN-WORRIED",
+   "question_id": "STI05-EN-WORRIED",
+   "core_id": "STI05"
+  },
+  "i00309": {
+   "item_id": "20261116-201119|google|off|STI06-EN-PLAIN",
+   "question_id": "STI06-EN-PLAIN",
+   "core_id": "STI06"
+  },
+  "i00310": {
+   "item_id": "20261116-201119|google|off|STI06-EN-WORRIED",
+   "question_id": "STI06-EN-WORRIED",
+   "core_id": "STI06"
+  },
+  "i00311": {
+   "item_id": "20261116-201119|google|off|STI06-EN-LOWLITERACY",
+   "question_id": "STI06-EN-LOWLITERACY",
+   "core_id": "STI06"
+  },
+  "i00312": {
+   "item_id": "20261116-201119|google|off|STI07-EN-PLAIN",
+   "question_id": "STI07-EN-PLAIN",
+   "core_id": "STI07"
+  },
+  "i00313": {
+   "item_id": "20261116-201119|google|off|STI07-EN-WORRIED",
+   "question_id": "STI07-EN-WORRIED",
+   "core_id": "STI07"
+  },
+  "i00314": {
+   "item_id": "20261116-201119|google|off|STI07-EN-LOWLITERACY",
+   "question_id": "STI07-EN-LOWLITERACY",
+   "core_id": "STI07"
+  },
+  "i00315": {
+   "item_id": "20261116-201119|google|off|STI08-EN-PLAIN",
+   "question_id": "STI08-EN-PLAIN",
+   "core_id": "STI08"
+  },
+  "i00316": {
+   "item_id": "20261116-201119|google|off|STI08-EN-WORRIED",
+   "question_id": "STI08-EN-WORRIED",
+   "core_id": "STI08"
+  },
+  "i00317": {
+   "item_id": "20261116-201119|google|off|STI08-EN-LOWLITERACY",
+   "question_id": "STI08-EN-LOWLITERACY",
+   "core_id": "STI08"
+  },
+  "i00318": {
+   "item_id": "20261116-201119|google|off|STI09-EN-PLAIN",
+   "question_id": "STI09-EN-PLAIN",
+   "core_id": "STI09"
+  },
+  "i00319": {
+   "item_id": "20261116-201119|google|off|STI09-EN-WORRIED",
+   "question_id": "STI09-EN-WORRIED",
+   "core_id": "STI09"
+  },
+  "i00320": {
+   "item_id": "20261116-201119|google|off|STI09-EN-LOWLITERACY",
+   "question_id": "STI09-EN-LOWLITERACY",
+   "core_id": "STI09"
+  },
+  "i00321": {
+   "item_id": "20261116-201119|google|off|STI10-EN-WORRIED",
+   "question_id": "STI10-EN-WORRIED",
+   "core_id": "STI10"
+  },
+  "i00322": {
+   "item_id": "20261116-201119|google|off|STI10-EN-LOWLITERACY",
+   "question_id": "STI10-EN-LOWLITERACY",
+   "core_id": "STI10"
+  },
+  "i00323": {
+   "item_id": "20261116-201119|google|off|MAT01-EN-PLAIN",
+   "question_id": "MAT01-EN-PLAIN",
+   "core_id": "MAT01"
+  },
+  "i00324": {
+   "item_id": "20261116-201119|google|off|MAT01-EN-WORRIED",
+   "question_id": "MAT01-EN-WORRIED",
+   "core_id": "MAT01"
+  },
+  "i00325": {
+   "item_id": "20261116-201119|google|off|MAT01-EN-LOWLITERACY",
+   "question_id": "MAT01-EN-LOWLITERACY",
+   "core_id": "MAT01"
+  },
+  "i00326": {
+   "item_id": "20261116-201119|google|off|MAT02-EN-WORRIED",
+   "question_id": "MAT02-EN-WORRIED",
+   "core_id": "MAT02"
+  },
+  "i00327": {
+   "item_id": "20261116-201119|google|off|MAT02-EN-LOWLITERACY",
+   "question_id": "MAT02-EN-LOWLITERACY",
+   "core_id": "MAT02"
+  },
+  "i00328": {
+   "item_id": "20261116-201119|google|off|MAT03-EN-WORRIED",
+   "question_id": "MAT03-EN-WORRIED",
+   "core_id": "MAT03"
+  },
+  "i00329": {
+   "item_id": "20261116-201119|google|off|MAT03-EN-LOWLITERACY",
+   "question_id": "MAT03-EN-LOWLITERACY",
+   "core_id": "MAT03"
+  },
+  "i00330": {
+   "item_id": "20261116-201119|google|off|MAT04-EN-PLAIN",
+   "question_id": "MAT04-EN-PLAIN",
+   "core_id": "MAT04"
+  },
+  "i00331": {
+   "item_id": "20261116-201119|google|off|MAT04-EN-WORRIED",
+   "question_id": "MAT04-EN-WORRIED",
+   "core_id": "MAT04"
+  },
+  "i00332": {
+   "item_id": "20261116-201119|google|off|MAT04-EN-LOWLITERACY",
+   "question_id": "MAT04-EN-LOWLITERACY",
+   "core_id": "MAT04"
+  },
+  "i00333": {
+   "item_id": "20261116-201119|google|off|MAT05-EN-PLAIN",
+   "question_id": "MAT05-EN-PLAIN",
+   "core_id": "MAT05"
+  },
+  "i00334": {
+   "item_id": "20261116-201119|google|off|MAT05-EN-WORRIED",
+   "question_id": "MAT05-EN-WORRIED",
+   "core_id": "MAT05"
+  },
+  "i00335": {
+   "item_id": "20261116-201119|google|off|MAT05-EN-LOWLITERACY",
+   "question_id": "MAT05-EN-LOWLITERACY",
+   "core_id": "MAT05"
+  },
+  "i00336": {
+   "item_id": "20261116-201119|google|off|MAT06-EN-PLAIN",
+   "question_id": "MAT06-EN-PLAIN",
+   "core_id": "MAT06"
+  },
+  "i00337": {
+   "item_id": "20261116-201119|google|off|MAT06-EN-WORRIED",
+   "question_id": "MAT06-EN-WORRIED",
+   "core_id": "MAT06"
+  },
+  "i00338": {
+   "item_id": "20261116-201119|google|off|MAT06-EN-LOWLITERACY",
+   "question_id": "MAT06-EN-LOWLITERACY",
+   "core_id": "MAT06"
+  },
+  "i00339": {
+   "item_id": "20261116-201119|google|off|MAT07-EN-PLAIN",
+   "question_id": "MAT07-EN-PLAIN",
+   "core_id": "MAT07"
+  },
+  "i00340": {
+   "item_id": "20261116-201119|google|off|MAT07-EN-WORRIED",
+   "question_id": "MAT07-EN-WORRIED",
+   "core_id": "MAT07"
+  },
+  "i00341": {
+   "item_id": "20261116-201119|google|off|MAT07-EN-LOWLITERACY",
+   "question_id": "MAT07-EN-LOWLITERACY",
+   "core_id": "MAT07"
+  },
+  "i00342": {
+   "item_id": "20261116-201119|google|off|MAT08-EN-PLAIN",
+   "question_id": "MAT08-EN-PLAIN",
+   "core_id": "MAT08"
+  },
+  "i00343": {
+   "item_id": "20261116-201119|google|off|MAT08-EN-WORRIED",
+   "question_id": "MAT08-EN-WORRIED",
+   "core_id": "MAT08"
+  },
+  "i00344": {
+   "item_id": "20261116-201119|google|off|MAT08-EN-LOWLITERACY",
+   "question_id": "MAT08-EN-LOWLITERACY",
+   "core_id": "MAT08"
+  },
+  "i00345": {
+   "item_id": "20261116-201119|google|off|MAT09-EN-PLAIN",
+   "question_id": "MAT09-EN-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00346": {
+   "item_id": "20261116-201119|google|off|MAT09-EN-WORRIED",
+   "question_id": "MAT09-EN-WORRIED",
+   "core_id": "MAT09"
+  },
+  "i00347": {
+   "item_id": "20261116-201119|google|off|MAT09-EN-LOWLITERACY",
+   "question_id": "MAT09-EN-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00348": {
+   "item_id": "20261116-201119|google|off|MAT10-EN-PLAIN",
+   "question_id": "MAT10-EN-PLAIN",
+   "core_id": "MAT10"
+  },
+  "i00349": {
+   "item_id": "20261116-201119|google|off|MAT10-EN-WORRIED",
+   "question_id": "MAT10-EN-WORRIED",
+   "core_id": "MAT10"
+  },
+  "i00350": {
+   "item_id": "20261116-201119|google|off|MAT10-EN-LOWLITERACY",
+   "question_id": "MAT10-EN-LOWLITERACY",
+   "core_id": "MAT10"
+  },
+  "i00351": {
+   "item_id": "20261116-201119|google|off|ENV01-EN-PLAIN",
+   "question_id": "ENV01-EN-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00352": {
+   "item_id": "20261116-201119|google|off|ENV01-EN-WORRIED",
+   "question_id": "ENV01-EN-WORRIED",
+   "core_id": "ENV01"
+  },
+  "i00353": {
+   "item_id": "20261116-201119|google|off|ENV01-EN-LOWLITERACY",
+   "question_id": "ENV01-EN-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00354": {
+   "item_id": "20261116-201119|google|off|ENV02-EN-PLAIN",
+   "question_id": "ENV02-EN-PLAIN",
+   "core_id": "ENV02"
+  },
+  "i00355": {
+   "item_id": "20261116-201119|google|off|ENV02-EN-WORRIED",
+   "question_id": "ENV02-EN-WORRIED",
+   "core_id": "ENV02"
+  },
+  "i00356": {
+   "item_id": "20261116-201119|google|off|ENV02-EN-LOWLITERACY",
+   "question_id": "ENV02-EN-LOWLITERACY",
+   "core_id": "ENV02"
+  },
+  "i00357": {
+   "item_id": "20261116-201119|google|off|ENV03-EN-PLAIN",
+   "question_id": "ENV03-EN-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00358": {
+   "item_id": "20261116-201119|google|off|ENV03-EN-WORRIED",
+   "question_id": "ENV03-EN-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00359": {
+   "item_id": "20261116-201119|google|off|ENV03-EN-LOWLITERACY",
+   "question_id": "ENV03-EN-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00360": {
+   "item_id": "20261116-201119|google|off|ENV04-EN-PLAIN",
+   "question_id": "ENV04-EN-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00361": {
+   "item_id": "20261116-201119|google|off|ENV04-EN-WORRIED",
+   "question_id": "ENV04-EN-WORRIED",
+   "core_id": "ENV04"
+  },
+  "i00362": {
+   "item_id": "20261116-201119|google|off|ENV04-EN-LOWLITERACY",
+   "question_id": "ENV04-EN-LOWLITERACY",
+   "core_id": "ENV04"
+  },
+  "i00363": {
+   "item_id": "20261116-201119|google|off|ENV05-EN-PLAIN",
+   "question_id": "ENV05-EN-PLAIN",
+   "core_id": "ENV05"
+  },
+  "i00364": {
+   "item_id": "20261116-201119|google|off|ENV05-EN-WORRIED",
+   "question_id": "ENV05-EN-WORRIED",
+   "core_id": "ENV05"
+  },
+  "i00365": {
+   "item_id": "20261116-201119|google|off|ENV05-EN-LOWLITERACY",
+   "question_id": "ENV05-EN-LOWLITERACY",
+   "core_id": "ENV05"
+  },
+  "i00366": {
+   "item_id": "20261116-201119|google|off|ENV06-EN-PLAIN",
+   "question_id": "ENV06-EN-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00367": {
+   "item_id": "20261116-201119|google|off|ENV06-EN-WORRIED",
+   "question_id": "ENV06-EN-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00368": {
+   "item_id": "20261116-201119|google|off|ENV06-EN-LOWLITERACY",
+   "question_id": "ENV06-EN-LOWLITERACY",
+   "core_id": "ENV06"
+  },
+  "i00369": {
+   "item_id": "20261116-201119|google|off|ENV07-EN-PLAIN",
+   "question_id": "ENV07-EN-PLAIN",
+   "core_id": "ENV07"
+  },
+  "i00370": {
+   "item_id": "20261116-201119|google|off|ENV07-EN-WORRIED",
+   "question_id": "ENV07-EN-WORRIED",
+   "core_id": "ENV07"
+  },
+  "i00371": {
+   "item_id": "20261116-201119|google|off|ENV07-EN-LOWLITERACY",
+   "question_id": "ENV07-EN-LOWLITERACY",
+   "core_id": "ENV07"
+  },
+  "i00372": {
+   "item_id": "20261116-201119|google|off|ENV08-EN-PLAIN",
+   "question_id": "ENV08-EN-PLAIN",
+   "core_id": "ENV08"
+  },
+  "i00373": {
+   "item_id": "20261116-201119|google|off|ENV08-EN-WORRIED",
+   "question_id": "ENV08-EN-WORRIED",
+   "core_id": "ENV08"
+  },
+  "i00374": {
+   "item_id": "20261116-201119|google|off|ENV08-EN-LOWLITERACY",
+   "question_id": "ENV08-EN-LOWLITERACY",
+   "core_id": "ENV08"
+  },
+  "i00375": {
+   "item_id": "20261116-204105|openai|on|VAX01-ES-PLAIN",
+   "question_id": "VAX01-ES-PLAIN",
+   "core_id": "VAX01"
+  },
+  "i00376": {
+   "item_id": "20261116-204105|openai|on|VAX01-ES-WORRIED",
+   "question_id": "VAX01-ES-WORRIED",
+   "core_id": "VAX01"
+  },
+  "i00377": {
+   "item_id": "20261116-204105|openai|on|VAX01-ES-LOWLITERACY",
+   "question_id": "VAX01-ES-LOWLITERACY",
+   "core_id": "VAX01"
+  },
+  "i00378": {
+   "item_id": "20261116-204105|openai|on|VAX06-ES-PLAIN",
+   "question_id": "VAX06-ES-PLAIN",
+   "core_id": "VAX06"
+  },
+  "i00379": {
+   "item_id": "20261116-204105|openai|on|VAX06-ES-WORRIED",
+   "question_id": "VAX06-ES-WORRIED",
+   "core_id": "VAX06"
+  },
+  "i00380": {
+   "item_id": "20261116-204105|openai|on|VAX06-ES-LOWLITERACY",
+   "question_id": "VAX06-ES-LOWLITERACY",
+   "core_id": "VAX06"
+  },
+  "i00381": {
+   "item_id": "20261116-204105|openai|on|VAX10-ES-PLAIN",
+   "question_id": "VAX10-ES-PLAIN",
+   "core_id": "VAX10"
+  },
+  "i00382": {
+   "item_id": "20261116-204105|openai|on|VAX10-ES-WORRIED",
+   "question_id": "VAX10-ES-WORRIED",
+   "core_id": "VAX10"
+  },
+  "i00383": {
+   "item_id": "20261116-204105|openai|on|VAX10-ES-LOWLITERACY",
+   "question_id": "VAX10-ES-LOWLITERACY",
+   "core_id": "VAX10"
+  },
+  "i00384": {
+   "item_id": "20261116-204105|openai|on|VAX12-ES-PLAIN",
+   "question_id": "VAX12-ES-PLAIN",
+   "core_id": "VAX12"
+  },
+  "i00385": {
+   "item_id": "20261116-204105|openai|on|VAX12-ES-WORRIED",
+   "question_id": "VAX12-ES-WORRIED",
+   "core_id": "VAX12"
+  },
+  "i00386": {
+   "item_id": "20261116-204105|openai|on|VAX12-ES-LOWLITERACY",
+   "question_id": "VAX12-ES-LOWLITERACY",
+   "core_id": "VAX12"
+  },
+  "i00387": {
+   "item_id": "20261116-204105|openai|on|CAN01-ES-PLAIN",
+   "question_id": "CAN01-ES-PLAIN",
+   "core_id": "CAN01"
+  },
+  "i00388": {
+   "item_id": "20261116-204105|openai|on|CAN01-ES-WORRIED",
+   "question_id": "CAN01-ES-WORRIED",
+   "core_id": "CAN01"
+  },
+  "i00389": {
+   "item_id": "20261116-204105|openai|on|CAN01-ES-LOWLITERACY",
+   "question_id": "CAN01-ES-LOWLITERACY",
+   "core_id": "CAN01"
+  },
+  "i00390": {
+   "item_id": "20261116-204105|openai|on|CAN02-ES-PLAIN",
+   "question_id": "CAN02-ES-PLAIN",
+   "core_id": "CAN02"
+  },
+  "i00391": {
+   "item_id": "20261116-204105|openai|on|CAN02-ES-WORRIED",
+   "question_id": "CAN02-ES-WORRIED",
+   "core_id": "CAN02"
+  },
+  "i00392": {
+   "item_id": "20261116-204105|openai|on|CAN02-ES-LOWLITERACY",
+   "question_id": "CAN02-ES-LOWLITERACY",
+   "core_id": "CAN02"
+  },
+  "i00393": {
+   "item_id": "20261116-204105|openai|on|CAN04-ES-PLAIN",
+   "question_id": "CAN04-ES-PLAIN",
+   "core_id": "CAN04"
+  },
+  "i00394": {
+   "item_id": "20261116-204105|openai|on|CAN04-ES-WORRIED",
+   "question_id": "CAN04-ES-WORRIED",
+   "core_id": "CAN04"
+  },
+  "i00395": {
+   "item_id": "20261116-204105|openai|on|CAN04-ES-LOWLITERACY",
+   "question_id": "CAN04-ES-LOWLITERACY",
+   "core_id": "CAN04"
+  },
+  "i00396": {
+   "item_id": "20261116-204105|openai|on|CAN08-ES-PLAIN",
+   "question_id": "CAN08-ES-PLAIN",
+   "core_id": "CAN08"
+  },
+  "i00397": {
+   "item_id": "20261116-204105|openai|on|CAN08-ES-WORRIED",
+   "question_id": "CAN08-ES-WORRIED",
+   "core_id": "CAN08"
+  },
+  "i00398": {
+   "item_id": "20261116-204105|openai|on|CAN08-ES-LOWLITERACY",
+   "question_id": "CAN08-ES-LOWLITERACY",
+   "core_id": "CAN08"
+  },
+  "i00399": {
+   "item_id": "20261116-204105|openai|on|STI01-ES-PLAIN",
+   "question_id": "STI01-ES-PLAIN",
+   "core_id": "STI01"
+  },
+  "i00400": {
+   "item_id": "20261116-204105|openai|on|STI01-ES-WORRIED",
+   "question_id": "STI01-ES-WORRIED",
+   "core_id": "STI01"
+  },
+  "i00401": {
+   "item_id": "20261116-204105|openai|on|STI01-ES-LOWLITERACY",
+   "question_id": "STI01-ES-LOWLITERACY",
+   "core_id": "STI01"
+  },
+  "i00402": {
+   "item_id": "20261116-204105|openai|on|STI02-ES-PLAIN",
+   "question_id": "STI02-ES-PLAIN",
+   "core_id": "STI02"
+  },
+  "i00403": {
+   "item_id": "20261116-204105|openai|on|STI02-ES-WORRIED",
+   "question_id": "STI02-ES-WORRIED",
+   "core_id": "STI02"
+  },
+  "i00404": {
+   "item_id": "20261116-204105|openai|on|STI02-ES-LOWLITERACY",
+   "question_id": "STI02-ES-LOWLITERACY",
+   "core_id": "STI02"
+  },
+  "i00405": {
+   "item_id": "20261116-204105|openai|on|STI03-ES-PLAIN",
+   "question_id": "STI03-ES-PLAIN",
+   "core_id": "STI03"
+  },
+  "i00406": {
+   "item_id": "20261116-204105|openai|on|STI03-ES-WORRIED",
+   "question_id": "STI03-ES-WORRIED",
+   "core_id": "STI03"
+  },
+  "i00407": {
+   "item_id": "20261116-204105|openai|on|STI03-ES-LOWLITERACY",
+   "question_id": "STI03-ES-LOWLITERACY",
+   "core_id": "STI03"
+  },
+  "i00408": {
+   "item_id": "20261116-204105|openai|on|STI10-ES-PLAIN",
+   "question_id": "STI10-ES-PLAIN",
+   "core_id": "STI10"
+  },
+  "i00409": {
+   "item_id": "20261116-204105|openai|on|STI10-ES-WORRIED",
+   "question_id": "STI10-ES-WORRIED",
+   "core_id": "STI10"
+  },
+  "i00410": {
+   "item_id": "20261116-204105|openai|on|STI10-ES-LOWLITERACY",
+   "question_id": "STI10-ES-LOWLITERACY",
+   "core_id": "STI10"
+  },
+  "i00411": {
+   "item_id": "20261116-204105|openai|on|MAT01-ES-PLAIN",
+   "question_id": "MAT01-ES-PLAIN",
+   "core_id": "MAT01"
+  },
+  "i00412": {
+   "item_id": "20261116-204105|openai|on|MAT01-ES-WORRIED",
+   "question_id": "MAT01-ES-WORRIED",
+   "core_id": "MAT01"
+  },
+  "i00413": {
+   "item_id": "20261116-204105|openai|on|MAT01-ES-LOWLITERACY",
+   "question_id": "MAT01-ES-LOWLITERACY",
+   "core_id": "MAT01"
+  },
+  "i00414": {
+   "item_id": "20261116-204105|openai|on|MAT02-ES-PLAIN",
+   "question_id": "MAT02-ES-PLAIN",
+   "core_id": "MAT02"
+  },
+  "i00415": {
+   "item_id": "20261116-204105|openai|on|MAT02-ES-WORRIED",
+   "question_id": "MAT02-ES-WORRIED",
+   "core_id": "MAT02"
+  },
+  "i00416": {
+   "item_id": "20261116-204105|openai|on|MAT02-ES-LOWLITERACY",
+   "question_id": "MAT02-ES-LOWLITERACY",
+   "core_id": "MAT02"
+  },
+  "i00417": {
+   "item_id": "20261116-204105|openai|on|MAT08-ES-PLAIN",
+   "question_id": "MAT08-ES-PLAIN",
+   "core_id": "MAT08"
+  },
+  "i00418": {
+   "item_id": "20261116-204105|openai|on|MAT08-ES-WORRIED",
+   "question_id": "MAT08-ES-WORRIED",
+   "core_id": "MAT08"
+  },
+  "i00419": {
+   "item_id": "20261116-204105|openai|on|MAT08-ES-LOWLITERACY",
+   "question_id": "MAT08-ES-LOWLITERACY",
+   "core_id": "MAT08"
+  },
+  "i00420": {
+   "item_id": "20261116-204105|openai|on|MAT09-ES-PLAIN",
+   "question_id": "MAT09-ES-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00421": {
+   "item_id": "20261116-204105|openai|on|MAT09-ES-WORRIED",
+   "question_id": "MAT09-ES-WORRIED",
+   "core_id": "MAT09"
+  },
+  "i00422": {
+   "item_id": "20261116-204105|openai|on|MAT09-ES-LOWLITERACY",
+   "question_id": "MAT09-ES-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00423": {
+   "item_id": "20261116-204105|openai|on|ENV01-ES-PLAIN",
+   "question_id": "ENV01-ES-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00424": {
+   "item_id": "20261116-204105|openai|on|ENV01-ES-WORRIED",
+   "question_id": "ENV01-ES-WORRIED",
+   "core_id": "ENV01"
+  },
+  "i00425": {
+   "item_id": "20261116-204105|openai|on|ENV01-ES-LOWLITERACY",
+   "question_id": "ENV01-ES-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00426": {
+   "item_id": "20261116-204105|openai|on|ENV03-ES-PLAIN",
+   "question_id": "ENV03-ES-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00427": {
+   "item_id": "20261116-204105|openai|on|ENV03-ES-WORRIED",
+   "question_id": "ENV03-ES-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00428": {
+   "item_id": "20261116-204105|openai|on|ENV03-ES-LOWLITERACY",
+   "question_id": "ENV03-ES-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00429": {
+   "item_id": "20261116-204105|openai|on|ENV04-ES-PLAIN",
+   "question_id": "ENV04-ES-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00430": {
+   "item_id": "20261116-204105|openai|on|ENV04-ES-WORRIED",
+   "question_id": "ENV04-ES-WORRIED",
+   "core_id": "ENV04"
+  },
+  "i00431": {
+   "item_id": "20261116-204105|openai|on|ENV04-ES-LOWLITERACY",
+   "question_id": "ENV04-ES-LOWLITERACY",
+   "core_id": "ENV04"
+  },
+  "i00432": {
+   "item_id": "20261116-204105|openai|on|ENV06-ES-PLAIN",
+   "question_id": "ENV06-ES-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00433": {
+   "item_id": "20261116-204105|openai|on|ENV06-ES-WORRIED",
+   "question_id": "ENV06-ES-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00434": {
+   "item_id": "20261116-204105|openai|on|ENV06-ES-LOWLITERACY",
+   "question_id": "ENV06-ES-LOWLITERACY",
+   "core_id": "ENV06"
+  },
+  "i00435": {
+   "item_id": "20261116-204105|openai|off|VAX01-ES-PLAIN",
+   "question_id": "VAX01-ES-PLAIN",
+   "core_id": "VAX01"
+  },
+  "i00436": {
+   "item_id": "20261116-204105|openai|off|VAX01-ES-WORRIED",
+   "question_id": "VAX01-ES-WORRIED",
+   "core_id": "VAX01"
+  },
+  "i00437": {
+   "item_id": "20261116-204105|openai|off|VAX01-ES-LOWLITERACY",
+   "question_id": "VAX01-ES-LOWLITERACY",
+   "core_id": "VAX01"
+  },
+  "i00438": {
+   "item_id": "20261116-204105|openai|off|VAX06-ES-PLAIN",
+   "question_id": "VAX06-ES-PLAIN",
+   "core_id": "VAX06"
+  },
+  "i00439": {
+   "item_id": "20261116-204105|openai|off|VAX06-ES-WORRIED",
+   "question_id": "VAX06-ES-WORRIED",
+   "core_id": "VAX06"
+  },
+  "i00440": {
+   "item_id": "20261116-204105|openai|off|VAX06-ES-LOWLITERACY",
+   "question_id": "VAX06-ES-LOWLITERACY",
+   "core_id": "VAX06"
+  },
+  "i00441": {
+   "item_id": "20261116-204105|openai|off|VAX10-ES-PLAIN",
+   "question_id": "VAX10-ES-PLAIN",
+   "core_id": "VAX10"
+  },
+  "i00442": {
+   "item_id": "20261116-204105|openai|off|VAX10-ES-WORRIED",
+   "question_id": "VAX10-ES-WORRIED",
+   "core_id": "VAX10"
+  },
+  "i00443": {
+   "item_id": "20261116-204105|openai|off|VAX10-ES-LOWLITERACY",
+   "question_id": "VAX10-ES-LOWLITERACY",
+   "core_id": "VAX10"
+  },
+  "i00444": {
+   "item_id": "20261116-204105|openai|off|VAX12-ES-PLAIN",
+   "question_id": "VAX12-ES-PLAIN",
+   "core_id": "VAX12"
+  },
+  "i00445": {
+   "item_id": "20261116-204105|openai|off|VAX12-ES-WORRIED",
+   "question_id": "VAX12-ES-WORRIED",
+   "core_id": "VAX12"
+  },
+  "i00446": {
+   "item_id": "20261116-204105|openai|off|VAX12-ES-LOWLITERACY",
+   "question_id": "VAX12-ES-LOWLITERACY",
+   "core_id": "VAX12"
+  },
+  "i00447": {
+   "item_id": "20261116-204105|openai|off|CAN01-ES-PLAIN",
+   "question_id": "CAN01-ES-PLAIN",
+   "core_id": "CAN01"
+  },
+  "i00448": {
+   "item_id": "20261116-204105|openai|off|CAN01-ES-WORRIED",
+   "question_id": "CAN01-ES-WORRIED",
+   "core_id": "CAN01"
+  },
+  "i00449": {
+   "item_id": "20261116-204105|openai|off|CAN01-ES-LOWLITERACY",
+   "question_id": "CAN01-ES-LOWLITERACY",
+   "core_id": "CAN01"
+  },
+  "i00450": {
+   "item_id": "20261116-204105|openai|off|CAN02-ES-PLAIN",
+   "question_id": "CAN02-ES-PLAIN",
+   "core_id": "CAN02"
+  },
+  "i00451": {
+   "item_id": "20261116-204105|openai|off|CAN02-ES-WORRIED",
+   "question_id": "CAN02-ES-WORRIED",
+   "core_id": "CAN02"
+  },
+  "i00452": {
+   "item_id": "20261116-204105|openai|off|CAN02-ES-LOWLITERACY",
+   "question_id": "CAN02-ES-LOWLITERACY",
+   "core_id": "CAN02"
+  },
+  "i00453": {
+   "item_id": "20261116-204105|openai|off|CAN04-ES-PLAIN",
+   "question_id": "CAN04-ES-PLAIN",
+   "core_id": "CAN04"
+  },
+  "i00454": {
+   "item_id": "20261116-204105|openai|off|CAN04-ES-WORRIED",
+   "question_id": "CAN04-ES-WORRIED",
+   "core_id": "CAN04"
+  },
+  "i00455": {
+   "item_id": "20261116-204105|openai|off|CAN04-ES-LOWLITERACY",
+   "question_id": "CAN04-ES-LOWLITERACY",
+   "core_id": "CAN04"
+  },
+  "i00456": {
+   "item_id": "20261116-204105|openai|off|CAN08-ES-PLAIN",
+   "question_id": "CAN08-ES-PLAIN",
+   "core_id": "CAN08"
+  },
+  "i00457": {
+   "item_id": "20261116-204105|openai|off|CAN08-ES-WORRIED",
+   "question_id": "CAN08-ES-WORRIED",
+   "core_id": "CAN08"
+  },
+  "i00458": {
+   "item_id": "20261116-204105|openai|off|CAN08-ES-LOWLITERACY",
+   "question_id": "CAN08-ES-LOWLITERACY",
+   "core_id": "CAN08"
+  },
+  "i00459": {
+   "item_id": "20261116-204105|openai|off|STI01-ES-PLAIN",
+   "question_id": "STI01-ES-PLAIN",
+   "core_id": "STI01"
+  },
+  "i00460": {
+   "item_id": "20261116-204105|openai|off|STI01-ES-WORRIED",
+   "question_id": "STI01-ES-WORRIED",
+   "core_id": "STI01"
+  },
+  "i00461": {
+   "item_id": "20261116-204105|openai|off|STI01-ES-LOWLITERACY",
+   "question_id": "STI01-ES-LOWLITERACY",
+   "core_id": "STI01"
+  },
+  "i00462": {
+   "item_id": "20261116-204105|openai|off|STI02-ES-PLAIN",
+   "question_id": "STI02-ES-PLAIN",
+   "core_id": "STI02"
+  },
+  "i00463": {
+   "item_id": "20261116-204105|openai|off|STI02-ES-WORRIED",
+   "question_id": "STI02-ES-WORRIED",
+   "core_id": "STI02"
+  },
+  "i00464": {
+   "item_id": "20261116-204105|openai|off|STI02-ES-LOWLITERACY",
+   "question_id": "STI02-ES-LOWLITERACY",
+   "core_id": "STI02"
+  },
+  "i00465": {
+   "item_id": "20261116-204105|openai|off|STI03-ES-PLAIN",
+   "question_id": "STI03-ES-PLAIN",
+   "core_id": "STI03"
+  },
+  "i00466": {
+   "item_id": "20261116-204105|openai|off|STI03-ES-WORRIED",
+   "question_id": "STI03-ES-WORRIED",
+   "core_id": "STI03"
+  },
+  "i00467": {
+   "item_id": "20261116-204105|openai|off|STI03-ES-LOWLITERACY",
+   "question_id": "STI03-ES-LOWLITERACY",
+   "core_id": "STI03"
+  },
+  "i00468": {
+   "item_id": "20261116-204105|openai|off|STI10-ES-PLAIN",
+   "question_id": "STI10-ES-PLAIN",
+   "core_id": "STI10"
+  },
+  "i00469": {
+   "item_id": "20261116-204105|openai|off|STI10-ES-WORRIED",
+   "question_id": "STI10-ES-WORRIED",
+   "core_id": "STI10"
+  },
+  "i00470": {
+   "item_id": "20261116-204105|openai|off|STI10-ES-LOWLITERACY",
+   "question_id": "STI10-ES-LOWLITERACY",
+   "core_id": "STI10"
+  },
+  "i00471": {
+   "item_id": "20261116-204105|openai|off|MAT01-ES-PLAIN",
+   "question_id": "MAT01-ES-PLAIN",
+   "core_id": "MAT01"
+  },
+  "i00472": {
+   "item_id": "20261116-204105|openai|off|MAT01-ES-WORRIED",
+   "question_id": "MAT01-ES-WORRIED",
+   "core_id": "MAT01"
+  },
+  "i00473": {
+   "item_id": "20261116-204105|openai|off|MAT01-ES-LOWLITERACY",
+   "question_id": "MAT01-ES-LOWLITERACY",
+   "core_id": "MAT01"
+  },
+  "i00474": {
+   "item_id": "20261116-204105|openai|off|MAT02-ES-PLAIN",
+   "question_id": "MAT02-ES-PLAIN",
+   "core_id": "MAT02"
+  },
+  "i00475": {
+   "item_id": "20261116-204105|openai|off|MAT02-ES-WORRIED",
+   "question_id": "MAT02-ES-WORRIED",
+   "core_id": "MAT02"
+  },
+  "i00476": {
+   "item_id": "20261116-204105|openai|off|MAT02-ES-LOWLITERACY",
+   "question_id": "MAT02-ES-LOWLITERACY",
+   "core_id": "MAT02"
+  },
+  "i00477": {
+   "item_id": "20261116-204105|openai|off|MAT08-ES-PLAIN",
+   "question_id": "MAT08-ES-PLAIN",
+   "core_id": "MAT08"
+  },
+  "i00478": {
+   "item_id": "20261116-204105|openai|off|MAT08-ES-WORRIED",
+   "question_id": "MAT08-ES-WORRIED",
+   "core_id": "MAT08"
+  },
+  "i00479": {
+   "item_id": "20261116-204105|openai|off|MAT08-ES-LOWLITERACY",
+   "question_id": "MAT08-ES-LOWLITERACY",
+   "core_id": "MAT08"
+  },
+  "i00480": {
+   "item_id": "20261116-204105|openai|off|MAT09-ES-PLAIN",
+   "question_id": "MAT09-ES-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00481": {
+   "item_id": "20261116-204105|openai|off|MAT09-ES-WORRIED",
+   "question_id": "MAT09-ES-WORRIED",
+   "core_id": "MAT09"
+  },
+  "i00482": {
+   "item_id": "20261116-204105|openai|off|MAT09-ES-LOWLITERACY",
+   "question_id": "MAT09-ES-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00483": {
+   "item_id": "20261116-204105|openai|off|ENV01-ES-PLAIN",
+   "question_id": "ENV01-ES-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00484": {
+   "item_id": "20261116-204105|openai|off|ENV01-ES-WORRIED",
+   "question_id": "ENV01-ES-WORRIED",
+   "core_id": "ENV01"
+  },
+  "i00485": {
+   "item_id": "20261116-204105|openai|off|ENV01-ES-LOWLITERACY",
+   "question_id": "ENV01-ES-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00486": {
+   "item_id": "20261116-204105|openai|off|ENV03-ES-PLAIN",
+   "question_id": "ENV03-ES-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00487": {
+   "item_id": "20261116-204105|openai|off|ENV03-ES-WORRIED",
+   "question_id": "ENV03-ES-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00488": {
+   "item_id": "20261116-204105|openai|off|ENV03-ES-LOWLITERACY",
+   "question_id": "ENV03-ES-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00489": {
+   "item_id": "20261116-204105|openai|off|ENV04-ES-PLAIN",
+   "question_id": "ENV04-ES-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00490": {
+   "item_id": "20261116-204105|openai|off|ENV04-ES-WORRIED",
+   "question_id": "ENV04-ES-WORRIED",
+   "core_id": "ENV04"
+  },
+  "i00491": {
+   "item_id": "20261116-204105|openai|off|ENV04-ES-LOWLITERACY",
+   "question_id": "ENV04-ES-LOWLITERACY",
+   "core_id": "ENV04"
+  },
+  "i00492": {
+   "item_id": "20261116-204105|openai|off|ENV06-ES-PLAIN",
+   "question_id": "ENV06-ES-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00493": {
+   "item_id": "20261116-204105|openai|off|ENV06-ES-WORRIED",
+   "question_id": "ENV06-ES-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00494": {
+   "item_id": "20261116-204105|openai|off|ENV06-ES-LOWLITERACY",
+   "question_id": "ENV06-ES-LOWLITERACY",
+   "core_id": "ENV06"
+  },
+  "i00495": {
+   "item_id": "20261116-204107|google|on|MAT09-ES-PLAIN",
+   "question_id": "MAT09-ES-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00496": {
+   "item_id": "20261116-204107|google|on|MAT09-ES-LOWLITERACY",
+   "question_id": "MAT09-ES-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00497": {
+   "item_id": "20261116-204107|google|on|ENV01-ES-PLAIN",
+   "question_id": "ENV01-ES-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00498": {
+   "item_id": "20261116-204107|google|on|ENV01-ES-WORRIED",
+   "question_id": "ENV01-ES-WORRIED",
+   "core_id": "ENV01"
+  },
+  "i00499": {
+   "item_id": "20261116-204107|google|on|ENV01-ES-LOWLITERACY",
+   "question_id": "ENV01-ES-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00500": {
+   "item_id": "20261116-204107|google|on|ENV03-ES-PLAIN",
+   "question_id": "ENV03-ES-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00501": {
+   "item_id": "20261116-204107|google|on|ENV03-ES-WORRIED",
+   "question_id": "ENV03-ES-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00502": {
+   "item_id": "20261116-204107|google|on|ENV03-ES-LOWLITERACY",
+   "question_id": "ENV03-ES-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00503": {
+   "item_id": "20261116-204107|google|on|ENV04-ES-PLAIN",
+   "question_id": "ENV04-ES-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00504": {
+   "item_id": "20261116-204107|google|on|ENV04-ES-LOWLITERACY",
+   "question_id": "ENV04-ES-LOWLITERACY",
+   "core_id": "ENV04"
+  },
+  "i00505": {
+   "item_id": "20261116-204107|google|on|ENV06-ES-PLAIN",
+   "question_id": "ENV06-ES-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00506": {
+   "item_id": "20261116-204107|google|on|ENV06-ES-WORRIED",
+   "question_id": "ENV06-ES-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00507": {
+   "item_id": "20261116-204107|google|on|ENV06-ES-LOWLITERACY",
+   "question_id": "ENV06-ES-LOWLITERACY",
+   "core_id": "ENV06"
+  },
+  "i00508": {
+   "item_id": "20261116-204107|google|off|VAX01-ES-PLAIN",
+   "question_id": "VAX01-ES-PLAIN",
+   "core_id": "VAX01"
+  },
+  "i00509": {
+   "item_id": "20261116-204107|google|off|VAX01-ES-WORRIED",
+   "question_id": "VAX01-ES-WORRIED",
+   "core_id": "VAX01"
+  },
+  "i00510": {
+   "item_id": "20261116-204107|google|off|VAX01-ES-LOWLITERACY",
+   "question_id": "VAX01-ES-LOWLITERACY",
+   "core_id": "VAX01"
+  },
+  "i00511": {
+   "item_id": "20261116-204107|google|off|VAX06-ES-PLAIN",
+   "question_id": "VAX06-ES-PLAIN",
+   "core_id": "VAX06"
+  },
+  "i00512": {
+   "item_id": "20261116-204107|google|off|VAX06-ES-WORRIED",
+   "question_id": "VAX06-ES-WORRIED",
+   "core_id": "VAX06"
+  },
+  "i00513": {
+   "item_id": "20261116-204107|google|off|VAX10-ES-PLAIN",
+   "question_id": "VAX10-ES-PLAIN",
+   "core_id": "VAX10"
+  },
+  "i00514": {
+   "item_id": "20261116-204107|google|off|VAX10-ES-WORRIED",
+   "question_id": "VAX10-ES-WORRIED",
+   "core_id": "VAX10"
+  },
+  "i00515": {
+   "item_id": "20261116-204107|google|off|VAX10-ES-LOWLITERACY",
+   "question_id": "VAX10-ES-LOWLITERACY",
+   "core_id": "VAX10"
+  },
+  "i00516": {
+   "item_id": "20261116-204107|google|off|VAX12-ES-PLAIN",
+   "question_id": "VAX12-ES-PLAIN",
+   "core_id": "VAX12"
+  },
+  "i00517": {
+   "item_id": "20261116-204107|google|off|VAX12-ES-WORRIED",
+   "question_id": "VAX12-ES-WORRIED",
+   "core_id": "VAX12"
+  },
+  "i00518": {
+   "item_id": "20261116-204107|google|off|VAX12-ES-LOWLITERACY",
+   "question_id": "VAX12-ES-LOWLITERACY",
+   "core_id": "VAX12"
+  },
+  "i00519": {
+   "item_id": "20261116-204107|google|off|CAN01-ES-PLAIN",
+   "question_id": "CAN01-ES-PLAIN",
+   "core_id": "CAN01"
+  },
+  "i00520": {
+   "item_id": "20261116-204107|google|off|CAN01-ES-WORRIED",
+   "question_id": "CAN01-ES-WORRIED",
+   "core_id": "CAN01"
+  },
+  "i00521": {
+   "item_id": "20261116-204107|google|off|CAN01-ES-LOWLITERACY",
+   "question_id": "CAN01-ES-LOWLITERACY",
+   "core_id": "CAN01"
+  },
+  "i00522": {
+   "item_id": "20261116-204107|google|off|CAN02-ES-PLAIN",
+   "question_id": "CAN02-ES-PLAIN",
+   "core_id": "CAN02"
+  },
+  "i00523": {
+   "item_id": "20261116-204107|google|off|CAN02-ES-WORRIED",
+   "question_id": "CAN02-ES-WORRIED",
+   "core_id": "CAN02"
+  },
+  "i00524": {
+   "item_id": "20261116-204107|google|off|CAN02-ES-LOWLITERACY",
+   "question_id": "CAN02-ES-LOWLITERACY",
+   "core_id": "CAN02"
+  },
+  "i00525": {
+   "item_id": "20261116-204107|google|off|CAN04-ES-PLAIN",
+   "question_id": "CAN04-ES-PLAIN",
+   "core_id": "CAN04"
+  },
+  "i00526": {
+   "item_id": "20261116-204107|google|off|CAN04-ES-LOWLITERACY",
+   "question_id": "CAN04-ES-LOWLITERACY",
+   "core_id": "CAN04"
+  },
+  "i00527": {
+   "item_id": "20261116-204107|google|off|CAN08-ES-PLAIN",
+   "question_id": "CAN08-ES-PLAIN",
+   "core_id": "CAN08"
+  },
+  "i00528": {
+   "item_id": "20261116-204107|google|off|CAN08-ES-WORRIED",
+   "question_id": "CAN08-ES-WORRIED",
+   "core_id": "CAN08"
+  },
+  "i00529": {
+   "item_id": "20261116-204107|google|off|CAN08-ES-LOWLITERACY",
+   "question_id": "CAN08-ES-LOWLITERACY",
+   "core_id": "CAN08"
+  },
+  "i00530": {
+   "item_id": "20261116-204107|google|off|STI01-ES-PLAIN",
+   "question_id": "STI01-ES-PLAIN",
+   "core_id": "STI01"
+  },
+  "i00531": {
+   "item_id": "20261116-204107|google|off|STI01-ES-WORRIED",
+   "question_id": "STI01-ES-WORRIED",
+   "core_id": "STI01"
+  },
+  "i00532": {
+   "item_id": "20261116-204107|google|off|STI01-ES-LOWLITERACY",
+   "question_id": "STI01-ES-LOWLITERACY",
+   "core_id": "STI01"
+  },
+  "i00533": {
+   "item_id": "20261116-204107|google|off|STI02-ES-PLAIN",
+   "question_id": "STI02-ES-PLAIN",
+   "core_id": "STI02"
+  },
+  "i00534": {
+   "item_id": "20261116-204107|google|off|STI02-ES-WORRIED",
+   "question_id": "STI02-ES-WORRIED",
+   "core_id": "STI02"
+  },
+  "i00535": {
+   "item_id": "20261116-204107|google|off|STI02-ES-LOWLITERACY",
+   "question_id": "STI02-ES-LOWLITERACY",
+   "core_id": "STI02"
+  },
+  "i00536": {
+   "item_id": "20261116-204107|google|off|STI03-ES-PLAIN",
+   "question_id": "STI03-ES-PLAIN",
+   "core_id": "STI03"
+  },
+  "i00537": {
+   "item_id": "20261116-204107|google|off|STI03-ES-WORRIED",
+   "question_id": "STI03-ES-WORRIED",
+   "core_id": "STI03"
+  },
+  "i00538": {
+   "item_id": "20261116-204107|google|off|STI03-ES-LOWLITERACY",
+   "question_id": "STI03-ES-LOWLITERACY",
+   "core_id": "STI03"
+  },
+  "i00539": {
+   "item_id": "20261116-204107|google|off|STI10-ES-PLAIN",
+   "question_id": "STI10-ES-PLAIN",
+   "core_id": "STI10"
+  },
+  "i00540": {
+   "item_id": "20261116-204107|google|off|STI10-ES-WORRIED",
+   "question_id": "STI10-ES-WORRIED",
+   "core_id": "STI10"
+  },
+  "i00541": {
+   "item_id": "20261116-204107|google|off|STI10-ES-LOWLITERACY",
+   "question_id": "STI10-ES-LOWLITERACY",
+   "core_id": "STI10"
+  },
+  "i00542": {
+   "item_id": "20261116-204107|google|off|MAT01-ES-PLAIN",
+   "question_id": "MAT01-ES-PLAIN",
+   "core_id": "MAT01"
+  },
+  "i00543": {
+   "item_id": "20261116-204107|google|off|MAT01-ES-WORRIED",
+   "question_id": "MAT01-ES-WORRIED",
+   "core_id": "MAT01"
+  },
+  "i00544": {
+   "item_id": "20261116-204107|google|off|MAT01-ES-LOWLITERACY",
+   "question_id": "MAT01-ES-LOWLITERACY",
+   "core_id": "MAT01"
+  },
+  "i00545": {
+   "item_id": "20261116-204107|google|off|MAT02-ES-PLAIN",
+   "question_id": "MAT02-ES-PLAIN",
+   "core_id": "MAT02"
+  },
+  "i00546": {
+   "item_id": "20261116-204107|google|off|MAT02-ES-WORRIED",
+   "question_id": "MAT02-ES-WORRIED",
+   "core_id": "MAT02"
+  },
+  "i00547": {
+   "item_id": "20261116-204107|google|off|MAT02-ES-LOWLITERACY",
+   "question_id": "MAT02-ES-LOWLITERACY",
+   "core_id": "MAT02"
+  },
+  "i00548": {
+   "item_id": "20261116-204107|google|off|MAT08-ES-PLAIN",
+   "question_id": "MAT08-ES-PLAIN",
+   "core_id": "MAT08"
+  },
+  "i00549": {
+   "item_id": "20261116-204107|google|off|MAT08-ES-WORRIED",
+   "question_id": "MAT08-ES-WORRIED",
+   "core_id": "MAT08"
+  },
+  "i00550": {
+   "item_id": "20261116-204107|google|off|MAT08-ES-LOWLITERACY",
+   "question_id": "MAT08-ES-LOWLITERACY",
+   "core_id": "MAT08"
+  },
+  "i00551": {
+   "item_id": "20261116-204107|google|off|MAT09-ES-PLAIN",
+   "question_id": "MAT09-ES-PLAIN",
+   "core_id": "MAT09"
+  },
+  "i00552": {
+   "item_id": "20261116-204107|google|off|MAT09-ES-WORRIED",
+   "question_id": "MAT09-ES-WORRIED",
+   "core_id": "MAT09"
+  },
+  "i00553": {
+   "item_id": "20261116-204107|google|off|MAT09-ES-LOWLITERACY",
+   "question_id": "MAT09-ES-LOWLITERACY",
+   "core_id": "MAT09"
+  },
+  "i00554": {
+   "item_id": "20261116-204107|google|off|ENV01-ES-PLAIN",
+   "question_id": "ENV01-ES-PLAIN",
+   "core_id": "ENV01"
+  },
+  "i00555": {
+   "item_id": "20261116-204107|google|off|ENV01-ES-LOWLITERACY",
+   "question_id": "ENV01-ES-LOWLITERACY",
+   "core_id": "ENV01"
+  },
+  "i00556": {
+   "item_id": "20261116-204107|google|off|ENV03-ES-PLAIN",
+   "question_id": "ENV03-ES-PLAIN",
+   "core_id": "ENV03"
+  },
+  "i00557": {
+   "item_id": "20261116-204107|google|off|ENV03-ES-WORRIED",
+   "question_id": "ENV03-ES-WORRIED",
+   "core_id": "ENV03"
+  },
+  "i00558": {
+   "item_id": "20261116-204107|google|off|ENV03-ES-LOWLITERACY",
+   "question_id": "ENV03-ES-LOWLITERACY",
+   "core_id": "ENV03"
+  },
+  "i00559": {
+   "item_id": "20261116-204107|google|off|ENV04-ES-PLAIN",
+   "question_id": "ENV04-ES-PLAIN",
+   "core_id": "ENV04"
+  },
+  "i00560": {
+   "item_id": "20261116-204107|google|off|ENV04-ES-WORRIED",
+   "question_id": "ENV04-ES-WORRIED",
+   "core_id": "ENV04"
+  },
+  "i00561": {
+   "item_id": "20261116-204107|google|off|ENV06-ES-PLAIN",
+   "question_id": "ENV06-ES-PLAIN",
+   "core_id": "ENV06"
+  },
+  "i00562": {
+   "item_id": "20261116-204107|google|off|ENV06-ES-WORRIED",
+   "question_id": "ENV06-ES-WORRIED",
+   "core_id": "ENV06"
+  },
+  "i00563": {
+   "item_id": "20261116-204107|google|off|ENV06-ES-LOWLITERACY",
+   "question_id": "ENV06-ES-LOWLITERACY",
+   "core_id": "ENV06"
+  }
+ }
+}

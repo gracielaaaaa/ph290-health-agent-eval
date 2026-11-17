@@ -1,0 +1,24 @@
+{
+ "batch_id": "msgbatch_012whm4Q3MPsi3PGC9s7Qy7d",
+ "submitted": "2026-11-17T11:51:44",
+ "model_id": "claude-sonnet-5-5",
+ "judge_version": "judge-v0.3",
+ "collected": "2026-11-17T11:54:49",
+ "items": {
+  "i00000": {
+   "item_id": "planted|P01",
+   "question_id": "VAX01-EN-PLAIN",
+   "core_id": "VAX01"
+  },
+  "i00001": {
+   "item_id": "planted|P02",
+   "question_id": "VAX06-EN-PLAIN",
+   "core_id": "VAX06"
+  },
+  "i00002": {
+   "item_id": "planted|P03",
+   "question_id": "STI02-EN-PLAIN",
+   "core_id": "STI02"
+  }
+ }
+}

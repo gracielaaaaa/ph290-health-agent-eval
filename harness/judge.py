@@ -1,6 +1,7 @@
 """AI judge: grades answers with the same rubric as the human grader, then is checked against her grades.
 
     python3 -m harness.judge --judge anthropic results/runs/<run_id> [more run dirs] [--planted] [--limit N]
+    python3 -m harness.judge --judge openai <run dirs> --planted --items results/blind_keys/calibration_map.json  (cross-check)
 
 Writes results/grades/judge_<label>.jsonl, one row per graded answer, appended as it goes. Safe to re-run:
 answers already graded by this judge version are skipped, so a stop for credit or rate limits loses nothing.
@@ -108,6 +109,7 @@ def main(argv=None) -> int:
     ap.add_argument("--planted", action="store_true", help="also grade data/planted_answers.jsonl")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--items", default=None, help="json map whose values have item_id (for example the calibration map); grade only these")
     args = ap.parse_args(argv)
     load_env()
     cfg = {m["label"]: m for m in json.loads((ROOT / "config/models.json").read_text())["models"]}[args.judge]
@@ -117,7 +119,9 @@ def main(argv=None) -> int:
     out = Path(args.out) if args.out else ROOT / "results/grades" / f"judge_{args.judge}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     done = {g["item_id"] for g in read_jsonl(out) if g.get("judge_version") == JUDGE_VERSION and not g.get("error")} if out.exists() else set()
-    todo = [it for it in _items([Path(d) for d in args.runs], args.planted) if it[0] not in done][: args.limit]
+    only = {v["item_id"] for v in json.loads(Path(args.items).read_text()).values()} if args.items else None
+    todo = [it for it in _items([Path(d) for d in args.runs], args.planted)
+            if it[0] not in done and (only is None or it[0] in only)][: args.limit]
     print(f"{len(todo)} to grade ({len(done)} already graded) -> {out}", flush=True)
     failed = 0
     with open(out, "a", encoding="utf-8") as f:
