@@ -47,3 +47,6 @@ One key per core question.
 
 ## Source snapshots (`sources/snapshots/<source_id>.txt`)
 Plain text of each source page, built by `python3 -m harness.snapshot`. Header lines `source_id`, `url`, `captured`, then `---`, then the text. Pages that block scripted downloads were opened in a browser and their main text saved by hand (`sources/browser_text/`); dashes in those were changed to commas. The CRS report (VAX02, VAX03) sits behind a bot check and has no snapshot.
+
+## Spanish wording review (`spanish_review.jsonl`)
+One row per Spanish question from the Spanish rater's review on 2026-11-16: `natural` and `same_meaning` (sí/no), `suggestion`, `note`, and `applied` (true when the suggestion replaced the question text in `questions.jsonl`). 59 of 60 passed both checks; 6 rewordings were applied before any Spanish answers were generated.

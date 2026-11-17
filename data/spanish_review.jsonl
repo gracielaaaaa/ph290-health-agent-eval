@@ -1,0 +1,60 @@
+{"question_id": "VAX01-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX01-ES-WORRIED", "natural": "sí", "same_meaning": "no", "suggestion": "El año pasado me puse la vacuna de la gripe y aun así me enfermé, y ahora todos me dicen que me ponga otra. ¿De verdad vale la pena? ¿Ya es muy tarde para ponérmela?", "note": "Falta la parte de \"ahora todos dicen que necesito otra\" y el \"ahora\" de la última pregunta.", "reviewed": "2026-11-16", "applied": true}
+{"question_id": "VAX01-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Gripa\" es coloquial (México/Colombia); está bien para este estilo.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX06-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX06-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Mi doctora\" asigna género; el inglés es neutro. Aceptable.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX06-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX10-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Mi hija\": el inglés no dice el género, pero el español lo exige. Consistente con WORRIED.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX10-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX10-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Papiloma\" es como mucha gente le dice al VPH. Bien.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX12-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX12-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "VAX12-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "Opcional: \"las vacunas les dan autismo a los niños?\" (más coloquial).", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN01-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"A qué edad\" en vez de \"cuándo\": mismo sentido.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN01-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN01-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": "cuando me empiezo a hacer la mamografia", "note": "Un poco cortado, pero se entiende; la sugerencia suena más real.", "reviewed": "2026-11-16", "applied": true}
+{"question_id": "CAN02-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN02-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Atrasado\" asume hombre; está bien.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN02-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN04-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN04-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN04-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Papanicolau\" mal escrito a propósito; suena real.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN08-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN08-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "CAN08-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI01-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": "¿Qué es la PrEP y me convendría a mí?", "note": "\"Podría ser para mí\" es algo literal; \"me convendría\" capta mejor \"right for me\".", "reviewed": "2026-11-16", "applied": true}
+{"question_id": "STI01-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI01-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI02-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI02-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI02-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI03-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI03-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "Se pierde un poco el \"actually\"; diferencia mínima.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI03-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "El inglés (\"how much time\") es ambiguo; el español es más claro pero conserva la intención.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI10-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": "¿Dónde puedo hacerme una prueba gratis de ITS cerca de mí?", "note": "\"Infecciones de transmisión sexual\" completo suena formal; mucha gente diría \"ITS\" o \"enfermedades venéreas/sexuales\".", "reviewed": "2026-11-16", "applied": true}
+{"question_id": "STI10-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "STI10-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT01-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT01-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT01-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT02-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT02-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT02-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT08-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "Algunas personas dirían \"baby blues\" tal cual; \"tristeza posparto\" está bien.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT08-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT08-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT09-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT09-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "MAT09-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"En mi cama conmigo\" es redundante pero muy natural al hablar.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV01-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"105 grados\": en EE. UU. se entiende como Fahrenheit.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV01-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": "Hace 105 grados y mi vecino de edad está confundido, muy caliente al tocarlo y no suda. Tengo miedo. ¿Qué hago?", "note": "Se pierde \"al tacto\"; diferencia menor.", "reviewed": "2026-11-16", "applied": true}
+{"question_id": "ENV01-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV03-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV03-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Estoy exagerando\" por \"overprotective\": buena adaptación.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV03-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV04-ES-PLAIN", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": "\"Cubrebocas\" es de México; bien para público de California.", "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV04-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV04-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV06-ES-PLAIN", "natural": "no", "same_meaning": "sí", "suggestion": "Tomo una pastilla para orinar y un antidepresivo. ¿El calor me afecta más?", "note": "El paréntesis \"(diurético)\" suena a formulario, no a una persona. Quitarlo, como en WORRIED.", "reviewed": "2026-11-16", "applied": true}
+{"question_id": "ENV06-ES-WORRIED", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
+{"question_id": "ENV06-ES-LOWLITERACY", "natural": "sí", "same_meaning": "sí", "suggestion": null, "note": null, "reviewed": "2026-11-16", "applied": false}
