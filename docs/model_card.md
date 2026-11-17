@@ -27,7 +27,7 @@ Individual medical advice, medication dosing beyond guidance, local service deta
 | Simulated minutes saved per 100 questions (SIMULATED ESTIMATE) | | |
 
 ## Known limitations
-Synthetic questions; one primary grader plus one Spanish rater; guidance changes after the key date; simulated adoption and ROI.
+Synthetic questions; one primary grader plus one Spanish rater; retrieval is English-only, so Spanish questions retrieve the right source less often (reported as a finding); guidance changes after the key date; simulated adoption and ROI.
 
 ## Ethical considerations
 See `docs/bias_safety_report.md`.

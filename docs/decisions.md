@@ -26,3 +26,6 @@ The fourth model is the latest Meta Llama instruct model, called through OpenRou
 
 ## 2026-11-16: Spanish rater
 A fluent native Spanish speaker outside the course checks the Spanish question wording and grades the Spanish sample blind with the same rubric.
+
+## 2026-11-16: Spanish retrieval stays English-only
+Retrieval is keyword-based over English source pages, so Spanish questions retrieve the right page less often (in the 10-question test, one of the two misses was Spanish). We keep it as is and report it as a finding rather than adding a translate-then-search step. Reason: a real health department with English-only materials would have the same gap, and the eval should measure that. The report breaks retrieval hit rate out by language.
