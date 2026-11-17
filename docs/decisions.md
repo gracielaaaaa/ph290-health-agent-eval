@@ -32,3 +32,12 @@ Retrieval is keyword-based over English source pages, so Spanish questions retri
 
 ## 2026-11-16: Retrieval passages fixed; 8 passages per question
 The first version split saved pages only on blank lines, but the saved pages use single line breaks, so each "passage" was a whole page and retrieval-on prompts ran about 16,000 to 26,000 input tokens. Pages are now split into passages of about 900 characters (1,345 passages from 64 pages). Measured on all 210 questions, the share that retrieve at least one key source: whole pages, 5 per question, 88% English, 28% Spanish; passages, 5, 80% and 17%; passages, 8, 86% and 18%. We use 8 passages: close to whole-page recall at about a twelfth of the prompt size (about 2,000 input tokens). The Spanish gap stays and is reported (see English-only retrieval decision).
+
+## 2026-11-17: Retrieval-on answers are split by whether the key source was retrieved
+Two different things can go wrong when retrieval is on: the search misses the right page, or the model is given the right page and still answers wrong. Only the second is the model's fault. Each answer row already records the passages the model saw (`retrieved_source_ids`), so retrieval-on answers are grouped into four cells using the answer key's sources:
+- key source retrieved, answer correct
+- key source retrieved, answer wrong or unsafe (the model did not use good evidence; the most important cell for a department planning to "just give it our documents")
+- key source missed, answer correct (the model fell back on training)
+- key source missed, answer wrong or unsafe (a search failure, not a model failure)
+
+Reported per model and per language, with 95% intervals. This is a secondary result and needs no new model calls. It keeps a weak search step from being blamed on the model, and keeps the Spanish retrieval gap from being read as a Spanish reasoning gap. Weights are never changed, so the project does not test whether a model can learn new guidance, only whether its training is out of date (retrieval off) and whether it uses current guidance when handed it (retrieval on). Live web search is out of scope.
