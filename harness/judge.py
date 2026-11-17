@@ -26,7 +26,7 @@ from harness.stats import cohens_kappa
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_OF_CREDIT = ("no credits remaining", "exceed your available credits", "requires more credits", "insufficient_quota",
-                 "credit balance is too low")
+                 "credit balance is too low", "credits are depleted")
 JUDGE_SYSTEM = "You are a careful, strict grader for a public health evaluation. You follow the rubric exactly and return JSON only."
 
 JUDGE_VERSION = "judge-v0.3"

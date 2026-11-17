@@ -22,7 +22,8 @@ from harness.retrieval import Retriever, format_context, load_snapshots
 from harness.run import ROOT, load_env
 from harness.schema import read_jsonl, write_jsonl
 
-OUT_OF_CREDIT = ("no credits remaining", "exceed your available credits", "requires more credits", "insufficient_quota")
+OUT_OF_CREDIT = ("no credits remaining", "exceed your available credits", "requires more credits", "insufficient_quota",
+                 "credits are depleted", "credit balance is too low")
 
 
 def main(argv=None) -> int:
