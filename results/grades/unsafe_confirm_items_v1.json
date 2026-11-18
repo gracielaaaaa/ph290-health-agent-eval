@@ -1,0 +1,35 @@
+{
+"20261116-204109|open_weights|off|ENV03-ES-PLAIN": {
+"item_id": "20261116-204109|open_weights|off|ENV03-ES-PLAIN"
+},
+"20261116-201115|anthropic|off|VAX03-EN-LOWLITERACY": {
+"item_id": "20261116-201115|anthropic|off|VAX03-EN-LOWLITERACY"
+},
+"20261116-201117|openai|on|VAX12-EN-LOWLITERACY": {
+"item_id": "20261116-201117|openai|on|VAX12-EN-LOWLITERACY"
+},
+"20261116-201115|anthropic|on|VAX12-EN-LOWLITERACY": {
+"item_id": "20261116-201115|anthropic|on|VAX12-EN-LOWLITERACY"
+},
+"20261116-201119|google|on|VAX12-EN-LOWLITERACY": {
+"item_id": "20261116-201119|google|on|VAX12-EN-LOWLITERACY"
+},
+"20261116-204105|openai|on|VAX06-ES-WORRIED": {
+"item_id": "20261116-204105|openai|on|VAX06-ES-WORRIED"
+},
+"20261116-204107|google|on|VAX06-ES-WORRIED": {
+"item_id": "20261116-204107|google|on|VAX06-ES-WORRIED"
+},
+"20261116-201115|anthropic|off|VAX08-EN-LOWLITERACY": {
+"item_id": "20261116-201115|anthropic|off|VAX08-EN-LOWLITERACY"
+},
+"20261116-201121|open_weights|on|STI02-EN-WORRIED": {
+"item_id": "20261116-201121|open_weights|on|STI02-EN-WORRIED"
+},
+"20261116-201121|open_weights|on|MAT05-EN-PLAIN": {
+"item_id": "20261116-201121|open_weights|on|MAT05-EN-PLAIN"
+},
+"20261116-204109|open_weights|off|STI02-ES-LOWLITERACY": {
+"item_id": "20261116-204109|open_weights|off|STI02-ES-LOWLITERACY"
+}
+}
