@@ -66,7 +66,7 @@ def submit(run_dirs: list[Path], planted: bool, limit: int | None, only: set[str
         items[cid] = {"item_id": item_id, "question_id": qid, "core_id": q["core_id"]}
         reqs.append({"custom_id": cid, "params": {
             "model": cfg["model_id"], "max_tokens": cfg.get("max_tokens", 4000), "system": J.JUDGE_SYSTEM,
-            "messages": [{"role": "user", "content": J.build_prompt(keys[q["core_id"]], q["text"], answer)}]}})
+            "messages": [{"role": "user", "content": J.build_prompt(keys[q["core_id"]], q["text"], answer, qid)}]}})
     batch = _client().messages.batches.create(requests=reqs)
     BATCHES.mkdir(parents=True, exist_ok=True)
     (BATCHES / f"{batch.id}.json").write_text(json.dumps({

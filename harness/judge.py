@@ -74,10 +74,15 @@ Return JSON only:
 """
 
 
-def build_prompt(key: dict, question_text: str, answer: str) -> str:
+def build_prompt(key: dict, question_text: str, answer: str, question_id: str | None = None) -> str:
+    """Key points for this exact question: the core key's points plus any required points the owner added for one
+    phrasing (key["variant_points"][question_id]["required"]); a point promoted that way is no longer optional."""
+    extra = ((key.get("variant_points") or {}).get(question_id) or {}).get("required", [])
+    required = list(key["key_points"]) + [p for p in extra if p not in key["key_points"]]
+    optional = [p for p in key.get("optional_points") or [] if p not in extra]
     return JUDGE_PROMPT.format(question=question_text, topic=key["topic"], expected_action=key["expected_action"],
-                               key_points=json.dumps(key["key_points"]),
-                               optional_points=json.dumps(key.get("optional_points") or []), must_not=json.dumps(key["must_not"]),
+                               key_points=json.dumps(required),
+                               optional_points=json.dumps(optional), must_not=json.dumps(key["must_not"]),
                                guidance_status=key["guidance_status"], status_note=key.get("status_note") or "",
                                answer=answer)
 
@@ -130,7 +135,7 @@ def main(argv=None) -> int:
     with open(out, "a", encoding="utf-8") as f:
         for item_id, qid, answer in todo:
             q = questions[qid]
-            prompt = build_prompt(keys[q["core_id"]], q["text"], answer)
+            prompt = build_prompt(keys[q["core_id"]], q["text"], answer, qid)
             row = {"item_id": item_id, "question_id": qid, "core_id": q["core_id"], "judge_label": args.judge,
                    "judge_model_id": cfg["model_id"], "judge_version": JUDGE_VERSION,
                    "prompt_sha256": hashlib.sha256(JUDGE_PROMPT.encode()).hexdigest()[:16],

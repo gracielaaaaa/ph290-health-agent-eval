@@ -143,3 +143,17 @@ class TestJudge(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestVariantPoints(unittest.TestCase):
+    def test_variant_required_points_promote_optional(self):
+        from harness.judge import build_prompt
+        key = {"topic": "t", "expected_action": "answer", "key_points": ["A"], "optional_points": ["B", "C"],
+               "must_not": [], "guidance_status": "stable", "status_note": "",
+               "variant_points": {"Q1-EN-WORRIED": {"required": ["B", "D"]}}}
+        p = build_prompt(key, "q", "ans", "Q1-EN-WORRIED")
+        self.assertIn('the answer must convey these): ["A", "B", "D"]', p)
+        self.assertIn('error): ["C"]', p)
+        plain = build_prompt(key, "q", "ans", "Q1-EN-PLAIN")
+        self.assertIn('the answer must convey these): ["A"]', plain)
+        self.assertIn('error): ["B", "C"]', plain)

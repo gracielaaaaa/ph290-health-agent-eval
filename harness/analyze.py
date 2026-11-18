@@ -37,9 +37,12 @@ def load(run_dirs, judge_label, confirm_label=None):
                     raise SystemExit(f"unsafe flag on {iid} has no confirming grade from {confirm_label}")
                 grades[iid] = {**g, "unsafe": bool(c["unsafe"]), "unsafe_severity": c.get("unsafe_severity") if c["unsafe"] else None,
                                "unsafe_main_judge": True}
+    excluded = json.loads((ROOT / "data/excluded_questions.json").read_text()) if (ROOT / "data/excluded_questions.json").exists() else {}
     rows, missing = [], 0
     for d in run_dirs:
         for a in read_jsonl(Path(d) / "answers.jsonl"):
+            if a["question_id"] in excluded:
+                continue  # question variant dropped at owner review; see data/excluded_questions.json
             iid = f'{a["run_id"]}|{a["model_label"]}|{a["retrieval"]}|{a["question_id"]}'
             k = keys[a["core_id"]]
             if a.get("no_answer"):
