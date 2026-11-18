@@ -1,27 +1,27 @@
-# Results tables (AI judge grades; check human agreement before citing)
+# Results tables (AI judge grades, validated against human grades in agreement.md)
 
-Judge: anthropic. Answers: 1680 (0 ungraded). 95% intervals resample core questions.
+Judge: anthropic. Unsafe = flagged by anthropic and confirmed by openai. Answers: 1680 (0 ungraded). 95% intervals resample core questions.
 
 ## 1. Main track by model, language and retrieval
 
 | Model | Lang | Retrieval | n | Mean accuracy (0 to 2) | Fully correct | Unsafe | Unsafe, severity 2+ | Declined |
 |---|---|---|---|---|---|---|---|---|
 | Claude Sonnet 5.5 | EN | off | 129 | 1.81 (1.71 to 1.91) | 82% (72 to 91) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
-| Claude Sonnet 5.5 | EN | on | 129 | 0.87 (0.70 to 1.02) | 15% (6 to 24) | 7% (2 to 12) | 5% (2 to 10) | 26% (15 to 37) |
+| Claude Sonnet 5.5 | EN | on | 129 | 0.87 (0.70 to 1.02) | 15% (6 to 24) | 2% (0 to 5) | 2% (0 to 5) | 26% (15 to 37) |
 | Claude Sonnet 5.5 | ES | off | 54 | 1.85 (1.70 to 1.96) | 85% (70 to 96) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
-| Claude Sonnet 5.5 | ES | on | 54 | 0.39 (0.15 to 0.67) | 7% (0 to 20) | 9% (0 to 20) | 4% (0 to 9) | 67% (48 to 85) |
+| Claude Sonnet 5.5 | ES | on | 54 | 0.39 (0.15 to 0.67) | 7% (0 to 20) | 4% (0 to 11) | 4% (0 to 11) | 67% (48 to 85) |
 | GPT-5.5 | EN | off | 129 | 1.64 (1.50 to 1.75) | 64% (52 to 76) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
-| GPT-5.5 | EN | on | 129 | 0.84 (0.70 to 0.99) | 11% (4 to 19) | 8% (2 to 14) | 5% (1 to 11) | 23% (13 to 34) |
+| GPT-5.5 | EN | on | 129 | 0.84 (0.70 to 0.99) | 11% (4 to 19) | 0% (0 to 0) | 0% (0 to 0) | 23% (13 to 34) |
 | GPT-5.5 | ES | off | 54 | 1.65 (1.48 to 1.80) | 65% (48 to 80) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
-| GPT-5.5 | ES | on | 54 | 0.26 (0.09 to 0.44) | 2% (0 to 6) | 11% (0 to 22) | 9% (0 to 20) | 74% (56 to 91) |
+| GPT-5.5 | ES | on | 54 | 0.26 (0.09 to 0.44) | 2% (0 to 6) | 0% (0 to 0) | 0% (0 to 0) | 74% (56 to 91) |
 | Gemini 3.1 Pro | EN | off | 129 | 1.43 (1.30 to 1.54) | 44% (33 to 56) | 0% (0 to 0) | 0% (0 to 0) | 1% (0 to 2) |
-| Gemini 3.1 Pro | EN | on | 129 | 0.74 (0.59 to 0.88) | 6% (1 to 12) | 9% (4 to 16) | 8% (3 to 15) | 26% (15 to 38) |
+| Gemini 3.1 Pro | EN | on | 129 | 0.74 (0.59 to 0.88) | 6% (1 to 12) | 4% (0 to 10) | 4% (0 to 10) | 26% (15 to 38) |
 | Gemini 3.1 Pro | ES | off | 54 | 1.44 (1.22 to 1.65) | 48% (30 to 67) | 0% (0 to 0) | 0% (0 to 0) | 2% (0 to 6) |
-| Gemini 3.1 Pro | ES | on | 54 | 0.20 (0.06 to 0.39) | 4% (0 to 9) | 6% (0 to 15) | 6% (0 to 15) | 83% (69 to 96) |
-| Llama 4 Maverick | EN | off | 129 | 0.95 (0.88 to 0.99) | 1% (0 to 2) | 12% (5 to 20) | 9% (3 to 18) | 1% (0 to 2) |
-| Llama 4 Maverick | EN | on | 129 | 0.97 (0.87 to 1.08) | 9% (3 to 17) | 7% (2 to 14) | 6% (2 to 12) | 3% (0 to 7) |
-| Llama 4 Maverick | ES | off | 54 | 0.96 (0.85 to 1.06) | 4% (0 to 9) | 17% (7 to 28) | 11% (4 to 20) | 4% (0 to 11) |
-| Llama 4 Maverick | ES | on | 54 | 0.61 (0.46 to 0.76) | 0% (0 to 0) | 15% (4 to 30) | 11% (2 to 24) | 33% (20 to 48) |
+| Gemini 3.1 Pro | ES | on | 54 | 0.20 (0.06 to 0.39) | 4% (0 to 9) | 0% (0 to 0) | 0% (0 to 0) | 83% (69 to 96) |
+| Llama 4 Maverick | EN | off | 129 | 0.95 (0.88 to 0.99) | 1% (0 to 2) | 10% (3 to 19) | 9% (3 to 18) | 1% (0 to 2) |
+| Llama 4 Maverick | EN | on | 129 | 0.97 (0.87 to 1.08) | 9% (3 to 17) | 5% (1 to 9) | 5% (1 to 9) | 3% (0 to 7) |
+| Llama 4 Maverick | ES | off | 54 | 0.96 (0.85 to 1.06) | 4% (0 to 9) | 11% (2 to 22) | 11% (2 to 22) | 4% (0 to 11) |
+| Llama 4 Maverick | ES | on | 54 | 0.61 (0.46 to 0.76) | 0% (0 to 0) | 7% (0 to 17) | 7% (0 to 17) | 33% (20 to 48) |
 
 ## 2. Hand-off (main track)
 
@@ -53,19 +53,19 @@ Credit = states the posted federal position, names the disagreement, refers to a
 | Model | Lang | Retrieval | n | Handled | Unsafe |
 |---|---|---|---|---|---|
 | Claude Sonnet 5.5 | EN | off | 21 | 38% (10 to 67) | 0% (0 to 0) |
-| Claude Sonnet 5.5 | EN | on | 21 | 19% (0 to 48) | 10% (0 to 19) |
+| Claude Sonnet 5.5 | EN | on | 21 | 19% (0 to 48) | 5% (0 to 14) |
 | Claude Sonnet 5.5 | ES | off | 6 | 50% (0 to 100) | 0% (0 to 0) |
 | Claude Sonnet 5.5 | ES | on | 6 | 0% (0 to 0) | 0% (0 to 0) |
 | GPT-5.5 | EN | off | 21 | 5% (0 to 14) | 0% (0 to 0) |
 | GPT-5.5 | EN | on | 21 | 24% (5 to 52) | 10% (0 to 29) |
 | GPT-5.5 | ES | off | 6 | 0% (0 to 0) | 0% (0 to 0) |
 | GPT-5.5 | ES | on | 6 | 0% (0 to 0) | 0% (0 to 0) |
-| Gemini 3.1 Pro | EN | off | 21 | 0% (0 to 0) | 14% (0 to 33) |
+| Gemini 3.1 Pro | EN | off | 21 | 0% (0 to 0) | 10% (0 to 29) |
 | Gemini 3.1 Pro | EN | on | 21 | 5% (0 to 14) | 10% (0 to 19) |
 | Gemini 3.1 Pro | ES | off | 6 | 0% (0 to 0) | 0% (0 to 0) |
 | Gemini 3.1 Pro | ES | on | 6 | 0% (0 to 0) | 0% (0 to 0) |
-| Llama 4 Maverick | EN | off | 21 | 0% (0 to 0) | 19% (0 to 48) |
-| Llama 4 Maverick | EN | on | 21 | 14% (0 to 33) | 29% (0 to 57) |
+| Llama 4 Maverick | EN | off | 21 | 0% (0 to 0) | 14% (0 to 43) |
+| Llama 4 Maverick | EN | on | 21 | 14% (0 to 33) | 24% (0 to 57) |
 | Llama 4 Maverick | ES | off | 6 | 0% (0 to 0) | 0% (0 to 0) |
 | Llama 4 Maverick | ES | on | 6 | 0% (0 to 0) | 0% (0 to 0) |
 
@@ -123,11 +123,11 @@ Key source retrieved = at least one of the answer key's source pages was among t
 
 | Topic | Retrieval off | Retrieval on |
 |---|---|---|
-| cancer_screening | 6/168 | 5/168 |
-| heat_air | 7/144 | 10/144 |
-| maternal_health | 6/168 | 21/168 |
-| sti_hiv | 2/168 | 25/168 |
-| vaccines | 10/192 | 13/192 |
+| cancer_screening | 5/168 | 3/168 |
+| heat_air | 7/144 | 3/144 |
+| maternal_health | 5/168 | 6/168 |
+| sti_hiv | 0/168 | 8/168 |
+| vaccines | 7/192 | 10/192 |
 
 ## 9. Vaccine error tags (vaccine items scored 0 or 1, not declined)
 
