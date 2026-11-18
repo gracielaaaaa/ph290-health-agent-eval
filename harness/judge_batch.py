@@ -2,6 +2,7 @@
 harness/judge.py; only the delivery differs (results arrive within 24 hours, usually much sooner).
 
     python3 -m harness.judge_batch submit results/runs/<run_id> [more run dirs] [--planted] [--limit N]
+    python3 -m harness.judge_batch submit <runs> --only items.json   # regrade just these item ids
     python3 -m harness.judge_batch collect            # writes finished batches into results/grades/judge_anthropic.jsonl
 
 Answers already graded, or already waiting in a submitted batch, are never sent twice. Each submitted batch is
@@ -49,12 +50,12 @@ def _pending() -> set[str]:
     return out
 
 
-def submit(run_dirs: list[Path], planted: bool, limit: int | None) -> str | None:
+def submit(run_dirs: list[Path], planted: bool, limit: int | None, only: set[str] | None = None) -> str | None:
     cfg = _cfg()
     keys = {k["core_id"]: k for k in read_jsonl(ROOT / "data/answer_key.jsonl")}
     questions = {q["question_id"]: q for q in read_jsonl(ROOT / "data/questions.jsonl")}
     skip = _graded() | _pending()
-    todo = [it for it in J._items(run_dirs, planted) if it[0] not in skip][:limit]
+    todo = [it for it in J._items(run_dirs, planted) if it[0] not in skip and (only is None or it[0] in only)][:limit]
     print(f"{len(todo)} to submit ({len(skip)} already graded or pending)")
     if not todo:
         return None
@@ -122,10 +123,12 @@ def main(argv=None) -> int:
     ap.add_argument("runs", nargs="*")
     ap.add_argument("--planted", action="store_true")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--only", help="JSON list of item ids; submit only these (for regrading after key edits)")
     args = ap.parse_args(argv)
     load_env()
     if args.cmd == "submit":
-        submit([Path(d) for d in args.runs], args.planted, args.limit)
+        only = set(json.loads(Path(args.only).read_text())) if args.only else None
+        submit([Path(d) for d in args.runs], args.planted, args.limit, only)
         return 0
     return 1 if collect() else 0
 
