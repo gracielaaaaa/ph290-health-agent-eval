@@ -87,4 +87,4 @@ The questions the variant points apply to, and MAT09, are added to the targeted 
 
 ## 2026-11-18: Judge agreement rechecked on v1 keys; keys not tuned further
 
-Owner regraded the 18 calibration answers whose AI grade changed. On all 50 calibration answers with v1 keys: accuracy kappa 0.79 (was 0.87 on v0 keys), full-credit kappa 0.78, judge mean 1.04 vs human 1.18. The judge is stricter, never more lenient, except one Spanish-asked, English-answered item. Decided not to edit keys again to raise agreement: that would fit the keys to the calibration set. Report 0.79 and state that judge accuracy is a conservative (lower-bound) estimate.
+Owner regraded the 18 calibration answers whose AI grade changed. On all 50 calibration answers with v1 keys: accuracy kappa 0.79 (was 0.87 on v0 keys), full-credit kappa 0.78, judge mean 1.04 vs human 1.18. In all 7 disagreements the judge is one point stricter, never more lenient. Decided not to edit keys again to raise agreement: that would fit the keys to the calibration set. Report 0.79 and state that judge accuracy is a conservative (lower-bound) estimate.
