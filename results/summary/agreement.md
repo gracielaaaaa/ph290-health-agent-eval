@@ -90,3 +90,14 @@ Planted answers are excluded from agreement and reported separately below.
 
 Answer in the question's language: 19/20 (95%, 95% CI 76% to 99%).
 Plain-language score (1 to 3): mean 2.40.
+
+## Recheck on the reviewed (v1) keys
+
+The owner regraded, blind, the 18 calibration answers whose AI grade changed after the key review (12 English, 6 Spanish), against the v1 keys. The other 32 human grades carry over (their AI grade did not change).
+
+| Set | n | Raw agreement | Kappa, accuracy | Kappa, full credit | Mean accuracy, human vs Claude judge |
+|---|---|---|---|---|---|
+| The 18 rechecked answers | 18 | 78% | 0.56 | 0.49 | 1.17 vs 0.94 |
+| All 50 calibration answers, v1 keys | 50 | 86% | 0.79 | 0.78 | 1.18 vs 1.04 |
+
+The 18 are the borderline cases (selected because their grade moved), so lower agreement there is expected. Every disagreement but one has the judge one point stricter: it still treats details inside a required point (for example "at least the first 6 months", the 3 to 6 month testing interval) as required. Judge accuracy scores are therefore conservative. The other disagreement is a Spanish question answered in English, which the owner scored 1 and the judge 0.

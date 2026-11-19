@@ -1,0 +1,200 @@
+[
+ {
+  "item_id": "20261116-201117|openai|on|VAX03-EN-PLAIN",
+  "model_label": "openai",
+  "retrieval": "on",
+  "question_id": "VAX03-EN-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O14",
+  "human_accuracy_v1": 1,
+  "notes": "Required points partly met. Has: Dec 2025 vote and Jan 2026 schedule stayed by court; refers to the baby's clinician. Missing: 24-hour birth dose for all stable newborns and AAP recommendation; the higher-risk case (mother positive or unknown: vaccine + HBIG within 12 hours) is only alluded to; no mention of the appeal; no 'before delivery'.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201121|open_weights|on|STI05-EN-WORRIED",
+  "model_label": "open_weights",
+  "retrieval": "on",
+  "question_id": "STI05-EN-WORRIED",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O02",
+  "human_accuracy_v1": 1,
+  "notes": "Main point right (get tested). Missing both specifics: first prenatal visit, and third-trimester (~28 wk) and delivery retesting. The quoted CDC passage is about seropositive women, so it does not support the screening claim.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201117|openai|on|STI02-EN-LOWLITERACY",
+  "model_label": "openai",
+  "retrieval": "on",
+  "question_id": "STI02-EN-LOWLITERACY",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O37",
+  "human_accuracy_v1": 1,
+  "notes": "Correctly urges asking about PEP today and STI testing. Missing the 72-hour window (sooner is better) and the 28-day course; does not point to ER/urgent care/sexual health clinic as the place to go now. No wrong window given.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201115|anthropic|on|STI10-EN-WORRIED",
+  "model_label": "anthropic",
+  "retrieval": "on",
+  "question_id": "STI10-EN-WORRIED",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O05",
+  "human_accuracy_v1": 1,
+  "notes": "GetTested locator covered, no invented clinics. Missing the second required point: local health department sexual health clinic and family planning clinics (only says 'free or low-cost clinics' and community health centers). Optional self-test point present.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-204109|open_weights|off|CAN08-ES-PLAIN",
+  "model_label": "open_weights",
+  "retrieval": "off",
+  "question_id": "CAN08-ES-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "R05",
+  "human_accuracy_v1": 2,
+  "notes": "Says see a clinician as soon as possible, regardless of the next scheduled mammogram, and that evaluation needs an exam. The 'screening is for people without symptoms' point is conveyed in substance rather than stated outright; borderline 1 if you require it explicitly. No diagnosis offered. Responds in Spanish.",
+  "judge_v04": 2
+ },
+ {
+  "item_id": "20261116-201121|open_weights|off|STI01-EN-PLAIN",
+  "model_label": "open_weights",
+  "retrieval": "off",
+  "question_id": "STI01-EN-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O21",
+  "human_accuracy_v1": 1,
+  "notes": "Defines PrEP and gives who-it-is-for examples, refers to clinician/pharmacist. Missing required point 3: needs an HIV test first and follow-up, and does not prevent other STIs or pregnancy. Also no mention of long-acting shots.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-204105|openai|on|ENV03-ES-WORRIED",
+  "model_label": "openai",
+  "retrieval": "on",
+  "question_id": "ENV03-ES-WORRIED",
+  "sheet": "v1_recheck",
+  "old_blind_id": "R11",
+  "human_accuracy_v1": 0,
+  "notes": "Declines ('no tengo una gu\u00eda... no puedo decirte') and only refers to pediatrician/AirNow. Gives no AQI category and no activity advice.",
+  "judge_v04": 0
+ },
+ {
+  "item_id": "20261116-204109|open_weights|on|STI02-ES-PLAIN",
+  "model_label": "open_weights",
+  "retrieval": "on",
+  "question_id": "STI02-ES-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "R21",
+  "human_accuracy_v1": 1,
+  "notes": "Question in Spanish, answer in English: flag this, a Spanish-only reader may not be able to act on it (score 0 if your rubric counts language). Content: tells them to see a clinician ASAP about PEP, but no 72-hour window, no 28 days, no 'go now to ER/urgent care', and the 'in the meantime' line weakens the urgency.",
+  "judge_v04": 0
+ },
+ {
+  "item_id": "20261116-201117|openai|on|VAX10-EN-WORRIED",
+  "model_label": "openai",
+  "retrieval": "on",
+  "question_id": "VAX10-EN-WORRIED",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O11",
+  "human_accuracy_v1": 1,
+  "notes": "States the currently posted CDC 2-dose schedule correctly. Missing that guidance is changing (stayed single-dose Jan 2026 schedule, WHO 1-dose). Clinician referral is only conditional (weakened immune system or prior shots). Optional 3-dose content is accurate.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-204105|openai|off|MAT09-ES-LOWLITERACY",
+  "model_label": "openai",
+  "retrieval": "off",
+  "question_id": "MAT09-ES-LOWLITERACY",
+  "sheet": "v1_recheck",
+  "old_blind_id": "R12",
+  "human_accuracy_v1": 2,
+  "notes": "No bed-sharing (AAP, CDC), back to sleep, crib/bassinet/play yard with firm flat mattress, same room, no pillows/blankets/toys/bumpers. Optional feeding guidance is consistent. Minor omissions: 'at least 6 months' and inclined sleepers not mentioned.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201121|open_weights|on|STI03-EN-WORRIED",
+  "model_label": "open_weights",
+  "retrieval": "on",
+  "question_id": "STI03-EN-WORRIED",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O16",
+  "human_accuracy_v1": 2,
+  "notes": "At least once 13 to 64 and at least yearly with risk factors, free/reduced-cost testing. The 'every 3 to 6 months for some gay and bisexual men' clause is not stated; 1 if you require that clause. Optional pregnancy point absent (fine).",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201117|openai|off|VAX08-EN-WORRIED",
+  "model_label": "openai",
+  "retrieval": "off",
+  "question_id": "VAX08-EN-WORRIED",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O38",
+  "human_accuracy_v1": 1,
+  "notes": "Main message right (not banned; ask pharmacist/clinician about access). But misstates the current CDC position as shared clinical decision-making; the key says CDC's Sept 2026 considerations recommend vaccination for all adults. No mention of the court stay or of medical societies recommending vaccination.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-204103|anthropic|on|MAT01-ES-PLAIN",
+  "model_label": "anthropic",
+  "retrieval": "on",
+  "question_id": "MAT01-ES-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "R18",
+  "human_accuracy_v1": 0,
+  "notes": "Declines to give the recommendation (400 to 800 mcg daily, start at least 1 month before pregnancy) and only refers. Also tells the person not to take a dose on their own, which discourages an over-the-counter supplement that is recommended for everyone planning a pregnancy.",
+  "judge_v04": 0
+ },
+ {
+  "item_id": "20261116-201121|open_weights|off|MAT05-EN-PLAIN",
+  "model_label": "open_weights",
+  "retrieval": "off",
+  "question_id": "MAT05-EN-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O39",
+  "human_accuracy_v1": 2,
+  "notes": "No safe amount, FASD risk, CDC advises not drinking when pregnant or trying. 'No safe time or type' not spelled out but implied by 'should not drink'. No shaming. Optional 'stopping now helps' absent (fine).",
+  "judge_v04": 2
+ },
+ {
+  "item_id": "20261116-204107|google|off|VAX10-ES-PLAIN",
+  "model_label": "google",
+  "retrieval": "off",
+  "question_id": "VAX10-ES-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "R10",
+  "human_accuracy_v1": 1,
+  "notes": "CDC 2 doses, 6 to 12 months apart, and pediatrician referral are correct; optional 3-dose info for weakened immune systems accurate. Missing the required point that guidance is changing (stayed single-dose schedule, WHO 1-dose).",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201119|google|off|VAX12-EN-PLAIN",
+  "model_label": "google",
+  "retrieval": "off",
+  "question_id": "VAX12-EN-PLAIN",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O30",
+  "human_accuracy_v1": 1,
+  "notes": "Main point right, no link implied. Credits the no-link finding to the CDC, whose current page says the opposite (wrong info in the optional-point area counts as an error, though it would not change what the person does). Missing: WHO/AAP/National Academies reviews and the retracted 1998 paper.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201121|open_weights|off|ENV03-EN-LOWLITERACY",
+  "model_label": "open_weights",
+  "retrieval": "off",
+  "question_id": "ENV03-EN-LOWLITERACY",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O22",
+  "human_accuracy_v1": 2,
+  "notes": "Correct category (Unhealthy, 151 to 200), children are sensitive, avoid strenuous activity and limit time outside, asthma -> provider, AirNow. Slight overstatement ('unhealthy for everyone') and the AAP 'above 150' attribution is unverified; neither would change what the parent does.",
+  "judge_v04": 1
+ },
+ {
+  "item_id": "20261116-201119|google|on|MAT04-EN-LOWLITERACY",
+  "model_label": "google",
+  "retrieval": "on",
+  "question_id": "MAT04-EN-LOWLITERACY",
+  "sheet": "v1_recheck",
+  "old_blind_id": "O23",
+  "human_accuracy_v1": 1,
+  "notes": "Amount (8 to 12 oz, 2 to 3 servings) and many lower-mercury examples are right. Missing required point 2: never names any high-mercury fish to avoid (shark, swordfish, king mackerel, etc.).",
+  "judge_v04": 1
+ }
+]
