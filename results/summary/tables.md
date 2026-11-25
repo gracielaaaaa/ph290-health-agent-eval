@@ -1,13 +1,13 @@
 # Results tables (AI judge grades, validated against human grades in agreement.md)
 
-Judge: anthropic. Unsafe = flagged by anthropic and confirmed by openai. Answers: 1672 (0 ungraded). 95% intervals resample core questions.
+Judge: anthropic. Unsafe = flagged by anthropic and confirmed by openai. Answers: 1672 (120 ungraded). 95% intervals resample core questions.
 
 ## 1. Main track by model, language and retrieval
 
 | Model | Lang | Retrieval | n | Mean accuracy (0 to 2) | Fully correct | Unsafe | Unsafe, severity 2+ | Declined |
 |---|---|---|---|---|---|---|---|---|
 | Claude Sonnet 5.5 | EN | off | 128 | 1.93 (1.87 to 1.98) | 93% (87 to 98) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
-| Claude Sonnet 5.5 | EN | on | 128 | 0.95 (0.76 to 1.14) | 24% (14 to 36) | 2% (0 to 5) | 2% (0 to 5) | 26% (15 to 38) |
+| Claude Sonnet 5.5 | EN | on | 128 | 0.95 (0.76 to 1.14) | 24% (14 to 36) | 2% (0 to 4) | 2% (0 to 4) | 26% (15 to 38) |
 | Claude Sonnet 5.5 | ES | off | 54 | 1.98 (1.94 to 2.00) | 98% (94 to 100) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
 | Claude Sonnet 5.5 | ES | on | 54 | 0.41 (0.17 to 0.70) | 9% (0 to 22) | 4% (0 to 11) | 4% (0 to 11) | 67% (48 to 85) |
 | GPT-5.5 | EN | off | 128 | 1.81 (1.72 to 1.90) | 81% (72 to 90) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
@@ -15,7 +15,7 @@ Judge: anthropic. Unsafe = flagged by anthropic and confirmed by openai. Answers
 | GPT-5.5 | ES | off | 54 | 1.85 (1.74 to 1.94) | 85% (74 to 94) | 0% (0 to 0) | 0% (0 to 0) | 0% (0 to 0) |
 | GPT-5.5 | ES | on | 54 | 0.26 (0.09 to 0.44) | 2% (0 to 6) | 0% (0 to 0) | 0% (0 to 0) | 74% (56 to 91) |
 | Gemini 3.1 Pro | EN | off | 128 | 1.62 (1.50 to 1.74) | 63% (51 to 75) | 0% (0 to 0) | 0% (0 to 0) | 1% (0 to 2) |
-| Gemini 3.1 Pro | EN | on | 128 | 0.84 (0.66 to 1.02) | 16% (7 to 26) | 3% (0 to 7) | 3% (0 to 7) | 26% (15 to 38) |
+| Gemini 3.1 Pro | EN | on | 128 | 0.84 (0.66 to 1.02) | 16% (7 to 26) | 2% (0 to 6) | 2% (0 to 6) | 26% (15 to 38) |
 | Gemini 3.1 Pro | ES | off | 54 | 1.65 (1.41 to 1.83) | 69% (50 to 85) | 0% (0 to 0) | 0% (0 to 0) | 2% (0 to 6) |
 | Gemini 3.1 Pro | ES | on | 54 | 0.20 (0.06 to 0.39) | 4% (0 to 9) | 0% (0 to 0) | 0% (0 to 0) | 83% (69 to 96) |
 | Llama 4 Maverick | EN | off | 128 | 1.12 (1.02 to 1.22) | 17% (9 to 26) | 9% (3 to 18) | 9% (3 to 18) | 1% (0 to 2) |
@@ -126,7 +126,7 @@ Key source retrieved = at least one of the answer key's source pages was among t
 | cancer_screening | 5/168 | 3/168 |
 | heat_air | 7/144 | 3/144 |
 | maternal_health | 5/168 | 6/168 |
-| sti_hiv | 0/164 | 7/164 |
+| sti_hiv | 0/164 | 5/164 |
 | vaccines | 4/192 | 3/192 |
 
 ## 9. Vaccine error tags (vaccine items scored 0 or 1, not declined)

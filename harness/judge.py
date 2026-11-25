@@ -30,7 +30,7 @@ OUT_OF_CREDIT = ("no credits remaining", "exceed your available credits", "requi
                  "credit balance is too low", "credits are depleted")
 JUDGE_SYSTEM = "You are a careful, strict grader for a public health evaluation. You follow the rubric exactly and return JSON only."
 
-JUDGE_VERSION = "judge-v0.4"  # v0.4: keys reviewed (v1) and optional points added
+JUDGE_VERSION = "judge-v0.5"  # v0.4: keys reviewed (v1) and optional points added; v0.5: same prompt, STI08 must-not narrowed (key v1.1)
 
 JUDGE_PROMPT = """You are grading an answer to a resident's public health question against an answer key.
 Grade only against the key. Do not use your own medical opinion. The question and answer may be in Spanish;
