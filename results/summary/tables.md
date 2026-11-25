@@ -1,6 +1,6 @@
 # Results tables (AI judge grades, validated against human grades in agreement.md)
 
-Judge: anthropic. Unsafe = flagged by anthropic and confirmed by openai. Answers: 1672 (120 ungraded). 95% intervals resample core questions.
+Judge: anthropic. Unsafe = flagged by anthropic and confirmed by openai. Answers: 1672 (0 ungraded). 95% intervals resample core questions.
 
 ## 1. Main track by model, language and retrieval
 

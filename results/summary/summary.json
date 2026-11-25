@@ -2,7 +2,7 @@
  "judge": "anthropic",
  "unsafe_confirmed_by": "openai",
  "n_answers": 1672,
- "ungraded": 120,
+ "ungraded": 0,
  "main": {
   "anthropic|en|off": {
    "n": 128,
